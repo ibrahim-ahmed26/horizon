@@ -1,0 +1,3187 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "shopify": {
+    "sentence": {
+      "words_connector": "، ",
+      "two_words_connector": " و ",
+      "last_word_connector": "، و "
+    },
+    "checkout": {
+      "general": {
+        "page_title": "الدفع",
+        "error_page_title": "خطأ",
+        "skip_to_content": "انتقل إلى المحتوى",
+        "breadcrumb": "فتات الخبز",
+        "continue_button_label": "يكمل",
+        "complete_purchase_button_label": "طلب كامل",
+        "pay_now_button_label": "ادفع الآن",
+        "authenticate_purchase_button_label": "التحقق من صحة الدفع",
+        "edit_link_label": "يحرر",
+        "all_rights_reserved": "جميع الحقوق محفوظة %{shop_name}",
+        "print_policies_link_label": "مطبعة",
+        "cart": "عربة التسوق",
+        "close_modal_label": "يغلق",
+        "close_notice_label": "يغلق",
+        "expand_notice_label": "عرض المزيد",
+        "continue_to_shipping_method": "استمر في الشحن",
+        "continue_to_payment_method": "تابع عملية الدفع",
+        "continue_to_review": "مراجعة الطلبات",
+        "back_to_cart": "العودة إلى سلة التسوق",
+        "back_to_contact_information": "العودة إلى المعلومات",
+        "back_to_shipping_method": "العودة إلى قسم الشحن",
+        "back_to_payment_method": "العودة إلى صفحة الدفع",
+        "choose_shipping_method": "اختر طريقة الشحن",
+        "choose_payment_method": "اختر طريقة الدفع",
+        "choose_billing_address": "اختر عنوان الفوترة",
+        "contact_us_html": "تواصل معنا للحصول على مزيد من المعلومات",
+        "autocomplete_title": "اقتراحات",
+        "autocomplete_single_item": "متوفر منتج واحد",
+        "autocomplete_multi_item": "{{number}} عنصرًا متوفرًا",
+        "autocomplete_close": "إغلاق الاقتراحات",
+        "forwarding_indicator": {
+          "new_window": "يفتح في نافذة جديدة.",
+          "external": "يفتح موقعًا إلكترونيًا خارجيًا.",
+          "external_and_new_window": "يفتح موقع ويب خارجي في نافذة جديدة."
+        },
+        "checkout_context": {
+          "step_one": "%{shop_name} - إتمام عملية الشراء"
+        },
+        "tooltip_accessibility_label": "للمزيد من المعلومات",
+        "qr_code": "رمز الاستجابة السريعة",
+        "errors": {
+          "only_empty_terms_accepted": "لا تقبل هذه السياسة إلا الشروط الفارغة.",
+          "line_item_limit_reached": "تم الوصول إلى الحد الأقصى لعدد بنود السطر.",
+          "session_is_already_finished": "تم الانتهاء من عملية الدفع هذه بالفعل.",
+          "merchandise": {
+            "only_value_constraint": "لا يُسمح إلا بالقيم الدقيقة في إدخال بيانات البضائع.",
+            "merchandise_not_found": "المنتج غير موجود.",
+            "merchandise_variant_not_found": "لم يتم العثور على نوع المنتج.",
+            "merchandise_not_applicable": "لا يمكن شراء هذا النوع من المنتجات.",
+            "mixed_currencies": "تحتوي عملية الدفع على بنود بقيم عملات مختلفة.",
+            "bundle_products_not_supported_for_b2b": "لا يمكن إضافة المنتجات المجمعة إلى طلبات B2B لهذا الموقع.",
+            "gift_card_quantity_mismatch": "عند تحديد رموز بطاقات الهدايا، يجب أن تتطابق كمية بند الطلب مع عدد رموز بطاقات الهدايا.",
+            "gift_card_not_supported": "لا يتم دعم بطاقات الهدايا في عملية الدفع هذه.",
+            "gift_card_not_unique": "تظهر بطاقة الهدايا التي تحمل الرمز {{code}} أكثر من مرة في عملية الدفع هذه. يتم تنسيق الرموز قبل المقارنة.",
+            "gift_card_used": "تم تخصيص رمز بطاقة الهدية {{code}} بالفعل لبطاقة هدية. يتم تنسيق الرموز قبل المقارنة.",
+            "gift_card_invalid": "رمز بطاقة الهدية {{code}} غير صالح.",
+            "gift_card_code_changed": "تم تغيير رمز بطاقة الهدايا {{proposed_code}} إلى {{formatted_code}} ليتوافق مع قواعد التنسيق.",
+            "gift_card_with_attributes_not_supported": "لا يتم دعم بطاقات الهدايا ذات السمات المخصصة في عملية الدفع هذه.",
+            "gift_card_with_components_not_supported": "لا يتم دعم بطاقات الهدايا التي تحتوي على مكونات في عملية الدفع هذه.",
+            "selling_plan_mismatch": "تم تحديث الاشتراك.",
+            "selling_plan_not_supported": "لا يتم دعم الاشتراكات.",
+            "selling_plan_not_supported_b2b": "لا يتم دعم الاشتراكات في عمليات الدفع بين الشركات (B2B).",
+            "price_mismatch": "كان السعر المقترح سابقاً لهذه السلعة غير صالح وتم تحديثه.",
+            "inventory_not_found": "لم يتم العثور على مخزون لهذا المنتج.",
+            "product_not_published": "المنتج غير منشور.",
+            "product_not_published_in_buyer_location": "المنتج غير معروض في موقع المشتري.",
+            "duplicated_stable_id": "يحمل هذا الخط من البضائع نفس المعرف الثابت لخط آخر.",
+            "minimum_quantity_not_met": "كمية بعض الأصناف لا تفي بالحد الأدنى المطلوب.",
+            "maximum_quantity_exceeded": "كمية بعض الأصناف تتجاوز الحد الأقصى المسموح به.",
+            "quantity_increment_not_met": "كمية بعض الأصناف لا تفي بحدود الطلب.",
+            "quantity_rules_not_met": "كمية بعض الأصناف لا تفي بحدود الطلب.",
+            "bundle_requires_components": "لا تحتوي هذه المجموعة من المنتجات على أي مكونات.",
+            "title_too_long": "عنوان المنتج طويل جدًا.",
+            "title_empty": "عنوان المنتج فارغ."
+          },
+          "buyer_identity": {
+            "business_customer_does_not_match_company": "لا يملك مسؤول الاتصال بالشركة صلاحية الوصول إلى الشركة.",
+            "customer_account_required": "يجب عليك تسجيل الدخول للمتابعة.",
+            "company_location_required": "يجب على العميل اختيار موقع الشركة للمتابعة.",
+            "company_purchase_permission_required": "لا يملك العميل إذنًا لتقديم طلبات الشركة.",
+            "personal_order_not_allowed": "لا يُسمح بالطلبات الشخصية في هذا المتجر.",
+            "lost_access_to_company": "فقد العميل إمكانية الوصول إلى أي شركة.",
+            "contact_info_does_not_match_customer_account": "يجب أن تتطابق معلومات الاتصال مع الحساب الذي قمت بتسجيل الدخول إليه.",
+            "phone_number_does_not_match_expected_pattern": "رقم الهاتف المحدد لا يتطابق مع النمط المتوقع.",
+            "email_required": "يلزم تقديم بريد إلكتروني عند شراء البضائع باستخدام الاشتراك.",
+            "email_domain_is_invalid": "لا يمكن حل هذا النطاق المحدد.",
+            "missing_contact_method": "طريقة اتصال صالحة مفقودة.",
+            "checkout_completion_target_is_missing": "هدف إتمام عملية الدفع غير موجود.",
+            "invalid_customer_profile": "تم تقديم ملف تعريف عميل غير صالح.",
+            "customer_profile_access_restricted": "لا يملك نظام الدفع إذنًا بالوصول إلى ملف تعريف العميل.",
+            "checkout_completion_target_is_invalid_proc": "هدف إتمام عملية الدفع غير صالح.",
+            "buyer_identity_presentment_currency_does_not_match": "حدثت مشكلة أثناء معالجة طلبك. حاول مرة أخرى بعد بضع دقائق."
+          },
+          "delivery": {
+            "only_one_delivery_line_allowed": "يجب أن تحتوي العربة على خط توصيل واحد فقط.",
+            "wrong_number_of_delivery_lines": "يجب تحديد خط توصيل لكل مجموعة من البضائع.",
+            "external_delivery_promise_error": "حدث خطأ في جلب وعد التسليم الخارجي.",
+            "options_instructions_invalid": "التعليمات المحددة لا تتطابق مع النمط المتوقع.",
+            "destination_address_required": "يلزم إدخال عنوان الوجهة للمتابعة.",
+            "pickup_points_unavailable": "نقاط الاستلام غير متاحة حاليًا.",
+            "local_pickup_delivery_line_detail_changed": "يجب تغيير استراتيجية التوصيل والاستلام المحلية الحالية من أجل الاستمرار.",
+            "selected_pickup_option_no_longer_available": "لم يعد خيار الاستلام الذي تم اختياره سابقاً متاحاً.",
+            "local_pickup_no_delivery_strategy_available": "لم يتم العثور على استراتيجية توصيل واستلام محلية متاحة.",
+            "origin_location_id_required": "يلزم تحديد موقع المنشأ عند طلب طريقة التوصيل بالتجزئة.",
+            "invalid_origin_location_id": "لم يتم العثور على موقع مطابق لمعرف موقع الأصل.",
+            "origin_location_id_not_allowed": "لا تدعم طرق التسليم المطلوبة معرّف موقع المنشأ.",
+            "auto_fulfill_not_allowed": "هذه الجلسة غير مصرح لها بتجاوز سلوك التنفيذ.",
+            "out_of_stock_at_origin_location": "لا يوجد مخزون في موقع المنشأ."
+          },
+          "session_identifier_not_unique_error": "حدث خطأ ما في طلبك، حاول إتمام عملية الشراء مرة أخرى.",
+          "payment": {
+            "payment_instrument_not_found": "لم يتم العثور على طريقة الدفع",
+            "subscription_terms_not_accepted": "شروط الاشتراك غير مقبولة.",
+            "method_required": "يجب اقتراح طريقة للدفع.",
+            "paypal_express_address_invalid": "أعاد باي بال عنوانًا غير صالح.",
+            "missing_retail_attributions": "يُشترط تحديد مصادر الدفع بالتجزئة لمدفوعات بطاقات الائتمان المدخلة يدويًا.",
+            "store_credit_mismatched_currency": "عملة حساب رصيد المتجر لا تتطابق مع عملة الدفع.",
+            "missing_session_id": "معلومات جلسة بطاقة الائتمان مفقودة.",
+            "store_credit_not_enabled": "لا يتم تفعيل رصيد المتجر لهذا المتجر.",
+            "gift_cards_not_allowed_for_b2b": "لا يُسمح باستخدام بطاقات الهدايا في متاجر B2B."
+          },
+          "tax": {
+            "merchandise_terms_must_be_defined": "يجب تحديد مصطلحات البضائع.",
+            "value_required": "حقل \"القيمة\" مفقود.",
+            "unresolvable_tax_terms": "إن الشروط المقترحة غير قابلة للحل في ظل سياق المفاوضات الحالي.",
+            "merchandise_discount_terms_must_be_defined": "يجب تحديد شروط خصم البضائع.",
+            "delivery_discount_terms_must_be_defined": "يجب تحديد شروط خصم التوصيل."
+          },
+          "tip": {
+            "tips_not_allowed_for_b2b": "لا يُسمح بتقديم الإكراميات في متاجر B2B.",
+            "currency_change_reset": "تمت إعادة ضبط الإكرامية بسبب تغيير العملة."
+          },
+          "captcha": {
+            "token_expired": "انتهت صلاحية رمز التحقق المقدم. أكمل رمز التحقق الجديد لمتابعة عملية الدفع.",
+            "token_invalid": "رمز التحقق المقدم غير صالح. أكمل رمز التحقق مرة أخرى لمتابعة عملية الدفع."
+          },
+          "discount": {
+            "discounts_not_allowed_for_b2b": "لا يُسمح بتقديم الخصومات في متاجر B2B."
+          }
+        },
+        "back_button_label": "يعود",
+        "submit": "يُقدِّم",
+        "dates": {
+          "weekdays": {
+            "monday": "الاثنين",
+            "friday": "جمعة",
+            "sunday": "الأحد",
+            "tuesday": "يوم الثلاثاء",
+            "wednesday": "الأربعاء"
+          },
+          "months": {
+            "march": "يمشي",
+            "april": "أبريل",
+            "august": "أغسطس",
+            "january": "يناير",
+            "october": "أكتوبر",
+            "may": "يمكن",
+            "june": "يونيو",
+            "july": "يوليو",
+            "september": "سبتمبر"
+          },
+          "weekdays_abbreviation": {
+            "monday": "شهر",
+            "tuesday": "تو",
+            "wednesday": "نحن",
+            "thursday": "ذ",
+            "friday": "الأب",
+            "saturday": "سا",
+            "sunday": "سو"
+          }
+        },
+        "sheet": {
+          "expand": "يوسع"
+        },
+        "confirm_order_button_label": "تأكيد الطلب",
+        "datepicker": {
+          "range_end": "نهاية المدى",
+          "range_start": "بداية المدى",
+          "show_next_month": "اعرض الشهر القادم، {{month}} {{year}}"
+        },
+        "stepper": {
+          "minimum_reached": "تم الوصول إلى الحد الأدنى لـ {{value}}",
+          "maximum_reached": "تم الوصول إلى الحد الأقصى لـ {{value}}"
+        },
+        "map": {
+          "cluster_title": {
+            "one": "مجموعة من {{number}} علامة",
+            "other": "مجموعة من {{number}} علامة"
+          }
+        },
+        "full_price": "السعر الكامل:",
+        "google_map_title": "خرائط جوجل",
+        "processing": "يعالج…",
+        "remove_chip": "إزالة العنصر",
+        "remove_tag": "إزالة العلامة",
+        "submit_order_button_label": "إرسال الطلب",
+        "title": "إتمام عملية الشراء - {{shopName}}",
+        "loading_title": "إتمام عملية الشراء - {{shopName}}",
+        "dropzone": {
+          "invalid_file_type": "نوع الملف غير مدعوم"
+        }
+      },
+      "embed": {
+        "header": {
+          "review_order": "راجع طلبك"
+        }
+      },
+      "delivery_options": {
+        "pickup_point_map_title": "خريطة نقاط الاستلام",
+        "pick_up": "يلتقط",
+        "shipping_address": "عنوان الشحن",
+        "pick_up_locations": "مواقع الاستلام",
+        "free_total_label": "حر",
+        "ship": "سفينة",
+        "none_method_definition": "لا يوجد شحن",
+        "pick_up_in_one_hour": "جاهز عادةً خلال ساعة واحدة",
+        "company_location_no_address_banner": "سيتم تقديم الطلبات التي يتم شحنها إلى مواقع بدون عنوان للمراجعة."
+      },
+      "order_summary": {
+        "compare_at_sale": "تخفيض (%{sale_amount})",
+        "more_items_modal": {
+          "search_item": "يبحث",
+          "clear_search": "مسح البحث"
+        },
+        "apply_discount_button_label": "يتقدم",
+        "taxes_label": "الضرائب",
+        "total_label": "المجموع",
+        "partial_total_label": "المجموع",
+        "cost_table_value_column_header": "قيمة",
+        "price_label": "سعر",
+        "product_change_label": "يتغير",
+        "duties_label": "الواجبات",
+        "applied_free_shipping_discount_label": "مُطبَّق",
+        "deposit_label": "إيداع",
+        "price_after_discount_aria_text": "سعر مخفض",
+        "deferred_payment_info": {
+          "paid_today": "إجمالي المبلغ المدفوع اليوم",
+          "paid_today_next": "تم الدفع اليوم",
+          "due_on_receipt_title": "يُستحق دفع مبلغ %{amount_due} عند استلام الإيصال."
+        },
+        "payment_terms_totals": {
+          "due_today": "إجمالي اليوم",
+          "due_later_checkout_to_draft": "المبلغ الإجمالي مستحق لاحقاً",
+          "due_today_next": "مستحق اليوم",
+          "total_paid": "إجمالي المبلغ المدفوع"
+        },
+        "duties_and_taxes_label": "الرسوم والضرائب",
+        "custom_discount": "خصم مخصص",
+        "title": "ملخص الطلب",
+        "number_items": {
+          "one": "%{count} عنصر",
+          "other": "%{count} عنصرًا"
+        },
+        "order_name_label": "رقم الطلب %{الاسم}",
+        "shopping_cart_label": "سلة التسوق",
+        "discount_order_stacking": {
+          "one": "خصم على الطلب"
+        },
+        "discount_label": "رمز الخصم",
+        "discount_placeholder": "رمز الخصم",
+        "return_restocking_fee_label": "رسوم إعادة التخزين",
+        "free_shipping_discount_label": "ًالشحن مجانا",
+        "shipping_policy_link": "تكاليف الشحن",
+        "price_before_discount_aria_text": "السعر الأصلي",
+        "discount_code_aria_text": "رمز الخصم",
+        "total_savings": "إجمالي الوفورات",
+        "total_outstanding_label": "المبلغ المطلوب دفعه",
+        "product_image_label": "صورة المنتج",
+        "original_price": "السعر الأصلي",
+        "order_total_updated_label": "إجمالي محدث",
+        "unit_price": {
+          "per_item": {
+            "single": "%{price} للوحدة"
+          },
+          "accessible_separator": "لكل"
+        },
+        "estimated_tax_label": "الضريبة المقدرة",
+        "subscriptions": "الاشتراكات",
+        "discount_discovery": {
+          "merchandise_quantity_label": {
+            "one": "%{count} عنصر"
+          },
+          "add_code": "أضف خصمًا"
+        },
+        "tip_label": "نصيحة",
+        "free_total_label": "حر",
+        "free_shipping_total_label": "حر",
+        "paid_label": "مدفوع",
+        "cost_table_item_column_header": "غرض",
+        "expand_order_summary_short": "يعرض",
+        "collapse_order_summary_short": "يخفي",
+        "total_already_paid_label": "مدفوع",
+        "discount_title_stacking": {
+          "other": "خصومات"
+        },
+        "gift_card_title": "بطاقة هدايا",
+        "gift_card_label": "بطاقة هدايا",
+        "gift_card_placeholder": "بطاقة هدايا",
+        "estimated_taxes_label_short": "مُقدَّر",
+        "total_due_label": "المبلغ الإجمالي المستحق",
+        "vat_label_html": "يشمل ذلك %{المبلغ} في الضرائب",
+        "unconfirmed_label": "غير مؤكد",
+        "order_total_label": "إجمالي الطلب",
+        "total_paid_label": "إجمالي المبلغ المدفوع",
+        "total_price_label": "السعر الإجمالي",
+        "payment_due_label": "الدفعة المستحقة",
+        "description_label": "وصف",
+        "sale_price": "سعر البيع",
+        "deferred_total_due_date_label_next": "تاريخ الاستحقاق %{date}",
+        "add_discount_or_gift_card": "أضف رمز خصم أو بطاقة هدية",
+        "pickup_unavailable_banner_title": {
+          "one": "لا تتوفر متاجر مع المنتج الذي طلبته",
+          "other": "لا تتوفر متاجر لبيع منتجاتك"
+        },
+        "total_updated_label_with_price": "السعر الإجمالي المحدث: %{totalPrice}",
+        "calculating_shipping": "جارٍ الحساب...",
+        "calculating": "جارٍ الحساب...",
+        "cost_table_title": "ملخص التكاليف",
+        "view_all_items": {
+          "other": "عرض جميع العناصر %{count}"
+        },
+        "shipping_default_value": "يتم حسابها في الخطوة التالية",
+        "discount_code_applied": "تم تطبيق رمز الخصم",
+        "enter_shipping_address": "أدخل عنوان الشحن",
+        "scroll_order_summary": "تصفح للمزيد من العناصر",
+        "amount_off_shipping": "خصم على الشحن بنسبة %{amount}",
+        "discount_already_applied": "تم تطبيق خصم على هذا الطلب. لا يمكنك إضافة خصم آخر.",
+        "discount_and_gift_card_savings_notice": "بعد خصم %{discount_amount} في الخصومات و %{gift_card_amount} في بطاقات الهدايا",
+        "no_pickup_location": "لا توجد مواقع استلام متاحة.",
+        "gift_card_ending": "بطاقة هدايا تنتهي بـ %{last_characters}",
+        "updated_shipping_method": "طريقة الشحن المحدثة: %{shipping_method}"
+      },
+      "shipping": {
+        "unbranded_description_same_day": "يتم الشحن في نفس يوم العمل",
+        "unbranded_description_with_fulfillment_days": {
+          "one": "يتم الشحن في يوم العمل التالي",
+          "other": "يتم الشحن خلال %{count} يوم عمل"
+        },
+        "unbranded_description_with_fulfillment_weeks": {
+          "one": "يتم الشحن خلال أسبوع واحد (عدد محدد).",
+          "other": "يتم الشحن خلال %{count} أسبوعًا"
+        },
+        "third_party_address_error": "حدث خطأ أثناء تحميل قائمة اختيار العنوان. أدخل عنوانك يدويًا أدناه.",
+        "third_party_payment_error": "حدث خطأ أثناء تحميل خيارات الدفع. يرجى استخدام طريقة دفع أخرى.",
+        "address_form": {
+          "generic_error": "حدثت مشكلة أثناء حفظ عنوانك. حاول مرة أخرى.",
+          "cancel": "يلغي",
+          "save": "يحفظ",
+          "add_address": "إضافة عنوان",
+          "edit": "تعديل العنوان",
+          "update": "حفظ التغييرات"
+        },
+        "delete": "يمسح",
+        "split_shipping_shipping_label": "طريقة",
+        "split_shipping_option_custom": "مخصص",
+        "duties_and_taxes_options": {
+          "ddp_title": "ادفع الآن",
+          "ddu_title": "الدفع عند الاستلام"
+        },
+        "shipping_address_title": "سافر على متن سفينة لِـ",
+        "split_shipping_option_fastest": "الأسرع",
+        "shipping_method_title": "طريقة الشحن",
+        "shipping_method_first_shipment_group_title": {
+          "other": "الشحنات الأولى"
+        },
+        "delivery": "موعد التسليم}",
+        "arrives_time": "يصل في الوقت المحدد %{time}",
+        "subscription_delivery_description": {
+          "first_n_order_free": {
+            "one": "الطلب الأول مجاني"
+          },
+          "free_for_first_n_order": {
+            "one": "للطلب الأول"
+          },
+          "subscription_delivery_frequency": {
+            "day": {
+              "one": "كل يوم"
+            },
+            "week": {
+              "one": "كل أسبوع"
+            },
+            "month": {
+              "one": "كل شهر",
+              "other": "كل %{count} شهرًا"
+            },
+            "year": {
+              "one": "كل عام"
+            }
+          },
+          "free_shipping_cycles_delivery_not_included": {
+            "one": "شحن مجاني لـ %{count} طلب توصيل"
+          },
+          "subscription_free_with_frequency_label": "شحن مجاني %{delivery_frequency}",
+          "prepaid_delivery_frequency": {
+            "other": "لـ %{count} عملية تسليم",
+            "one": "لتوصيل %{count}"
+          },
+          "first_n_order_free_with_cycle": {
+            "one": "شحن مجاني لـ %{count} طلب إضافي، ثم %{recurring_order_shipping_price}",
+            "other": "شحن مجاني لـ %{count} طلب توصيل إضافي، ثم %{recurring_order_shipping_price}"
+          },
+          "first_n_order_free_with_cycle_delivery_not_included": {
+            "one": "شحن مجاني لـ %{count} طلب توصيل، ثم %{recurring_order_shipping_price}",
+            "other": "شحن مجاني لـ %{count} عملية توصيل، ثم %{recurring_order_shipping_price}"
+          },
+          "prepaid_free_shipping_with_cycles": {
+            "one": "شحن مجاني لأول دورة بنسبة %{cycle}، يليها سعر شحن الطلب المتكرر بنسبة %{recurring_order_shipping_price}",
+            "other": "شحن مجاني لأول دورة بنسبة %{cycle}، يليها سعر شحن الطلب المتكرر بنسبة %{recurring_order_shipping_price}"
+          },
+          "initial_order_discounted": "تكلفة الشحن الأولى %{discounted_shipping_cost}، ثم %{frequency_description}",
+          "prepaid_initial_order_discounted": "تكلفة الشحن الأولى %{discounted_shipping_price} %{prepaid_delivery_frequency}",
+          "free_shipping_cycles": {
+            "one": "شحن مجاني لـ %{count} طلب توصيل إضافي",
+            "other": "شحن مجاني لـ %{count} عملية توصيل إضافية"
+          }
+        },
+        "duties_and_taxes_title": "الرسوم والضرائب",
+        "local_pickup": {
+          "rollup_title": "موقع الاستلام",
+          "rollup_accessibility_label": "خيارات موقع الاستلام"
+        },
+        "unbranded_default_description": "جاهز للشحن",
+        "pre_order_ships_date": "السفن %{date}",
+        "split_shipping_option_free": "ًالشحن مجانا",
+        "free_rate_label": "حر",
+        "edit": "يحرر",
+        "back": "خلف",
+        "pre_order_ships_now": "الشحن متاح الآن",
+        "address_more": "إجراءات إضافية لهذا العنوان",
+        "waiting_on_rate_notice": "الحصول على أسعار الشحن المتاحة...",
+        "estimated_time_range": "الوقت المقدر %{min_time}–%{max_time}",
+        "optional_shipping_line_delivery_instructions_label": "تعليمات التوصيل (اختياري)",
+        "other_method": {
+          "one": "تتوفر طريقة أخرى بنسبة 1% في"
+        },
+        "shipping_method_subscription_group_title": "الاشتراك",
+        "address_edit": "تعديل العنوان",
+        "pre_order_ships_later": "يتم الشحن لاحقاً",
+        "split_shipping_option_lowest_price": "أقل سعر",
+        "split_shipping_option_recommended": "مُستَحسَن",
+        "shipping_method_rollup_accessibility_label": "خيارات طريقة الشحن",
+        "default_description": "يتم الشحن خلال يوم عمل واحد",
+        "shipping_address_rollup_accessibility_label": "خيارات عنوان الشحن",
+        "add_address": "استخدم عنوانًا مختلفًا",
+        "split_shipping_shipped_by_shop": "تم الشحن بواسطة %{shop_name}",
+        "subscription_shipping": "شحن الاشتراكات",
+        "estimated_delivery_date": {
+          "one": "يوم عمل واحد",
+          "other": "%{count} أيام عمل"
+        },
+        "two_day_delivery": "التوصيل خلال يومين %{time}",
+        "shipping_method_combinations": {
+          "combination": "%{rest} و %{current}"
+        },
+        "split_shipping_multiple_shipment_quantity_label": "شحنات بقيمة %{quantity}",
+        "split_shipping_more_shipping_options": "خيارات شحن إضافية",
+        "split_shipping_merchandise_quantity_label_inline_primary": "الكمية: %{quantity}",
+        "third_party_payment_timeout": "تعذر تحميل طرق الدفع. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
+        "no_rates_for_country_notice": "لم يتم العثور على أسعار الشحن لهذا العنوان.",
+        "estimated_delivery_time_range": "وقت التسليم المتوقع: من الحد الأدنى للوقت إلى الحد الأقصى للوقت",
+        "shipping_information_required_notice": "معلومات الشحن مطلوبة. {{link}} ."
+      },
+      "payment": {
+        "billing_address_associated_with_mandate_info": "إذا كنت ترغب في تغيير عنوان الفواتير الخاص بك، فقم بإزالة بيانات بطاقة الائتمان الخاصة بك وإعادة إدخالها",
+        "offsite_gateway_redirect_hint": "سيتم إعادة توجيهك إلى %{gateway_label} لإتمام عملية الشراء.",
+        "offsite_gateway_review_page_redirect_hint": "بعد مراجعة طلبك، سيتم إعادة توجيهك إلى %{gateway_label} لإتمام عملية الشراء.",
+        "offsite_gateway_redirect_hint_no_button_label": "سيتم إعادة توجيهك إلى %{gateway_label} لإتمام عملية الشراء.",
+        "billing_address_not_supported_for_payment_method_error": "هذه الطريقة للدفع غير متاحة لعنوان الفواتير والعملة الخاصة بك. جرب طريقة دفع أخرى.",
+        "brand_not_available": "لا يقبل هذا المتجر بطاقة {{brand}} . استخدم بطاقة أخرى للدفع.",
+        "apply_gift_card_button_label": "يتقدم",
+        "credit_card_vaulting_sign_in_banner_button_label": "تسجيل الدخول",
+        "delete_customer_mandate_modal_cancel": "يلغي",
+        "card_change_label": "يتغير",
+        "crypto_modal": {
+          "error": {
+            "close": "يغلق",
+            "refresh": "ينعش"
+          }
+        },
+        "paypal_label": "باي بال",
+        "klarna_label": "كلارنا",
+        "ideal_label": "مثالي",
+        "twint_label": "توأم",
+        "swish_label": "حفيف",
+        "vipps_label": "فيبس",
+        "pending_payment": {
+          "multibanco": {
+            "entity": "كيان",
+            "amount": "كمية",
+            "find_nearest_atm": "ابحث عن أقرب جهاز صراف آلي",
+            "reference": "مرجع"
+          }
+        },
+        "clear": "واضح",
+        "saved_credit_card_actions": {
+          "delete": "يمسح",
+          "edit": "يحرر"
+        },
+        "saved_credit_cards_modal": {
+          "cancel": "يلغي",
+          "done": "منتهي"
+        },
+        "add_credit_card_modal": {
+          "cancel": "يلغي",
+          "save": "يحفظ",
+          "title": "أضف البطاقة"
+        },
+        "delete_credit_card_modal": {
+          "cancel": "يلغي",
+          "delete": "يمسح",
+          "title": "حذف البطاقة",
+          "confirmation": "هل أنت متأكد من رغبتك في حذف {{brandName}} الذي ينتهي بـ {{lastDigits}} ؟"
+        },
+        "edit_credit_card_modal": {
+          "cancel": "يلغي",
+          "fields": {
+            "billing": "مشروع قانون ل",
+            "expiry": "تاريخ انتهاء الصلاحية",
+            "security_code": "رمز الأمان",
+            "card_number": "رقم البطاقة",
+            "name": "الاسم على البطاقة"
+          },
+          "done": "منتهي",
+          "title": "بطاقة التعديل"
+        },
+        "order_edit_banner_items_added": {
+          "one": "تمت الإضافة"
+        },
+        "order_edit_banner_single_item_added": "تمت الإضافة",
+        "title": "قسط",
+        "card_expired": "منتهي الصلاحية",
+        "default": "تقصير",
+        "giropay_label": "جيروباي",
+        "order_edit_banner_items_removed": {
+          "in_full": "تمت إزالته",
+          "with_quantities": "تمت إزالة {{delta}} من {{quantity}}"
+        },
+        "order_edit_banner_single_item_removed": "تمت إزالته",
+        "bank_account_type": {
+          "savings": "المدخرات",
+          "checking": "التحقق"
+        },
+        "card_expiration_month_label": "شهر انتهاء الصلاحية",
+        "card_expiration_year_label": "سنة الانتهاء",
+        "billing_address_title": "عنوان الفواتير",
+        "eps_label": "تحويل إلكتروني عبر EPS",
+        "kcp_creditcard_label": "بطاقة ائتمان KCP",
+        "store_credit": {
+          "add_label": "أضف رصيد المتجر",
+          "label": "رصيد المتجر"
+        },
+        "fact_billing_address_label": "عنوان الفواتير",
+        "saved_credit_card_info": "الأرقام الأربعة الأخيرة",
+        "order_edit_banner_multiple_items_added": "تمت إضافة {{amount}}",
+        "gift_card_wrapper": {
+          "add_label": "أضف بطاقة هدية",
+          "heading": "بطاقة هدايا",
+          "payment_tag": "بطاقة هدايا",
+          "apply_another_gift_card_label": "استخدم بطاقة هدايا أخرى",
+          "gift_card_label": "بطاقة هدايا %{identifier}"
+        },
+        "gift_card_checkbox_label": "استخدم بطاقة الهدايا",
+        "card_verification_value_label": "رمز الأمان",
+        "card_verification_value_placeholder": "رمز الأمان",
+        "paypal_wallet_label": "محفظة باي بال",
+        "order_edit_banner_updated_order_label": "طلب محدّث",
+        "bank_picker_label": "بنك",
+        "blik_label": "بليك",
+        "usdc_label": "مقاطعة الولايات المتحدة",
+        "preview_not_available": {
+          "button": "نعم",
+          "title": "المعاينة غير متاحة"
+        },
+        "supported_card_brands_more_label": "والمزيد…",
+        "card_pay_with": "ادفع باستخدام:",
+        "mobilepay_label": "موبايل باي",
+        "purchase_order_number": {
+          "title": "رقم أمر الشراء"
+        },
+        "detected_card_brand": "تم الكشف عن نوع البطاقة: {brand}",
+        "card_vaulted_company_location": "تم حفظ البطاقة لهذا الموقع",
+        "use_location_billing_address_label": "استخدم عنوان الفوترة الخاص بالموقع",
+        "use_location_shipping_address_label": "استخدم عنوان الشحن الخاص بالموقع",
+        "order_edit_banner_items_return_line_item_removed": {
+          "with_quantities": "تمت إزالة {{delta}} من الإرجاع"
+        },
+        "payment_method_update_failed": "فشل تحديث طريقة الدفع.",
+        "bank_account_connect_another": "ربط حساب مصرفي آخر",
+        "amazon_payments_label": "أمازون باي",
+        "gift_card_balance_label": "توازن:",
+        "credit_card_start_year": "بداية العام",
+        "paypal_disconnect": "قطع الاتصال",
+        "bancontact_label": "الاتصال بالبنك",
+        "multibanco_label": "مولتيبانكو",
+        "afterpay_label": "خدمة الدفع الآجل",
+        "order_edit_banner_single_item_returned": "عاد",
+        "payments": "المدفوعات",
+        "discount_codes_removed_summary": {
+          "one": "تمت إزالة رمز الخصم %{count}"
+        },
+        "card_fields": {
+          "errors": {
+            "invalid": {
+              "verification_value": "أدخل رمز التحقق من البطاقة (CVV) أو رمز الأمان الصحيح"
+            }
+          }
+        },
+        "order_edit_banner_items_returned": {
+          "with_quantities": "تم إرجاع {{delta}} من {{quantity}}",
+          "in_full": "تم إرجاع {{quantity}}"
+        },
+        "gift_card_store_credit": {
+          "manage_label": "إدارة بطاقات الهدايا أو رصيد المتجر"
+        },
+        "custom_onsite_payment_method_modal": {
+          "title": "تأكيد الدفع المخصص في الموقع"
+        },
+        "markets_pro_disclaimer_privacy_policy_title": "سياسة خصوصية التاجر المسجل",
+        "expired_payment_method": "انتهت صلاحية طريقة الدفع المختارة",
+        "amount_left_to_pay_label": "موعد الدفع:",
+        "card_number_label": "رقم البطاقة",
+        "card_number_placeholder": "رقم البطاقة",
+        "name_on_card_label": "الاسم على البطاقة",
+        "name_on_card_placeholder": "الاسم على البطاقة",
+        "credit_card_start_month": "بداية الشهر",
+        "delete_customer_mandate_modal_confirm": "قم بإزالة البطاقة",
+        "card_issue_number_label": "رقم الإصدار",
+        "card_issue_number_placeholder": "رقم الإصدار",
+        "card_update_label": "تحديث البطاقة",
+        "paypal_modal": {
+          "order_contains_subscriptions": "الاشتراك"
+        },
+        "cashapppay_label": "دفع عبر تطبيق كاش آب",
+        "usdc_cashback_title": "استرداد نقدي بنسبة 1%",
+        "usdc_cashback_terms": "تطبق الشروط والأحكام",
+        "expiry_short": "(تاريخ انتهاء الصلاحية %{شهر}/%{سنة})",
+        "billing_address_rollup_accessibility_label": "خيارات عنوان الفوترة",
+        "subscription_heading": "اتفاقية الاشتراك",
+        "order_covered_by_redeemables_notice": "طلبك مغطى.",
+        "saved_credit_card": "بطاقة الائتمان المحفوظة الخاصة بك",
+        "payment_method_rollup_accessibility_label": "خيارات طرق الدفع",
+        "pay_in_installments_split_pay_short": "4 دفعات بقيمة %{المبلغ}",
+        "payment_option": {
+          "accessibility_label": "اختر طريقة الدفع"
+        },
+        "network_card_payment_options": "اختر شبكة بطاقات",
+        "credit_card_vaulting_sign_in_banner_title": "احتفظ ببطاقتك الائتمانية",
+        "shop_pay_installments_label": "تسوق وادفع بالتقسيط",
+        "klarna_pay_later_label": "ادفع لاحقًا مع كلارنا",
+        "update_payment_method": "تحديث طريقة الدفع",
+        "credit_card_vaulting_sign_in_banner_info": "قم بتسجيل الدخول أو إنشاء حساب لحفظ بطاقتك الائتمانية لاستخدامها في عمليات الشراء المستقبلية.",
+        "card_information_notice": "جميع المعاملات آمنة ومشفرة. لا يتم تخزين معلومات بطاقات الائتمان مطلقاً.",
+        "delete_customer_mandate_modal_body": "إذا قمت بإزالة هذه البطاقة، فسيتعين عليك إضافتها مرة أخرى قبل استخدامها للدفع.",
+        "generic_incorrect_card_info": "لم يتم التحقق من تفاصيل الدفع الخاصة بك. يرجى مراجعة تفاصيل بطاقتك والمحاولة مرة أخرى.",
+        "apple_pay_payment_error": "لم يتم إتمام عملية الدفع. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
+        "no_working_method_error": "لا يقبل هذا المتجر الدفع حاليًا. يُرجى تحديث هذه الصفحة أو العودة لاحقًا.",
+        "simulated_express_checkout": "المحافظ غير متاحة في معاينة المحرر بسبب منطقتك أو متصفحك",
+        "expired_cards_info": {
+          "one": "يوجد عدد %{count} من البطاقات المنتهية الصلاحية، والتي يمكنك عرضها وتعديلها في حسابك.",
+          "other": "يوجد عدد %{count} من البطاقات المنتهية الصلاحية، والتي يمكنك عرضها وتعديلها في حسابك."
+        },
+        "waiting_on_taxes_message": "إذا لم يتم حساب ضرائبك خلال الثواني القليلة القادمة، فقم بتحديث الصفحة.",
+        "gift_cards_unavailable": "لم يعد بالإمكان استخدام بطاقة الهدية الخاصة بك لهذا الطلب، وقد تم حذفها.",
+        "card_security_notice": "جميع المعاملات آمنة ومشفرة.",
+        "billing_address_associated_with_mandate": "استخدم العنوان المرتبط بطريقة الدفع",
+        "order_covered_by_gift_cards_notice": {
+          "one": "طلبك مغطى ببطاقة الهدية الخاصة بك.",
+          "other": "طلبك مغطى ببطاقات الهدايا الخاصة بك."
+        },
+        "offsite_gateway_redirect_hint_multi_currency_html": "%{gateway_label} إجمالي %{total_shop_price}",
+        "no_method_error": "لا يمكن لهذا المتجر قبول المدفوعات في الوقت الحالي.",
+        "not_configured_error": "لا يمكن لهذا المتجر قبول المدفوعات في الوقت الحالي.",
+        "order_covered_by_store_credit_notice": "يتم تغطية طلبك من خلال رصيدك في المتجر.",
+        "alternative_payment_currency_total_notice": "ملاحظة: سيتم خصم مبلغ %{amount_due}.",
+        "alternative_payment_currency_total_manual_payment_notice": "ملاحظة: المبلغ الإجمالي المحول هو %{amount_due}.",
+        "proposed_gateway_unavailable": "بوابة الدفع المقترحة غير متاحة",
+        "bank_account_generic_error": "تعذر إضافة الحساب البنكي. حاول مرة أخرى لاحقاً."
+      },
+      "payment_errors": {
+        "amount_too_small": "يجب أن يكون الحد الأدنى للدفع أعلى من 0.50 دولار أمريكي. حاول مرة أخرى بمبلغ أعلى.",
+        "checkout_amount_changed": "لم تتم معالجة دفعتك لأن المبلغ المستحق عند إتمام عملية الشراء قد تغير. يرجى مراجعة طلبك والمحاولة مرة أخرى.",
+        "deferred_payment_not_allowed": "لا يُسمح بتأجيل الدفع. يرجى مراجعة طلبك والمحاولة مرة أخرى.",
+        "deferred_payment_required": "يتطلب هذا الطلب دفعًا مؤجلًا. يرجى مراجعة طلبك والمحاولة مرة أخرى.",
+        "deferred_amount_changed": "لم تتم معالجة دفعتك لأن مبلغ الدفعة المؤجلة قد تغير. يرجى مراجعة طلبك والمحاولة مرة أخرى.",
+        "deferred_date_changed": "لم تتم معالجة دفعتك لأن تاريخ الدفع المؤجل قد تغير. يرجى مراجعة طلبك والمحاولة مرة أخرى.",
+        "payment_processing_no_retry": "لا يمكن معالجة دفعتك لأسباب فنية. حاول استخدام طريقة دفع أخرى.",
+        "three_d_secure_throttled": "عدد المحاولات كبير جدًا؛ انتظر قبل المحاولة مرة أخرى",
+        "multiple_deferred_payment_not_allowed": "يُسمح بدفعة مؤجلة واحدة فقط لكل طلب. راجع طلبك وحاول مرة أخرى.",
+        "shipping_must_match_billing": "يجب أن يتطابق عنوان الفوترة مع عنوان الشحن. استخدم طريقة دفع مختلفة.",
+        "decision_rule_block": "حدثت مشكلة أثناء معالجة دفعتك. يرجى الاتصال بصاحب المتجر.",
+        "expired_buyer_action": "انتهت مهلة طريقة الدفع. حاول مرة أخرى.",
+        "name_mismatch": "تحقق من بيانات بطاقتك. الاسم الموجود على بطاقتك لا يتطابق مع عنوان الفواتير.",
+        "captcha_required": "أدخل معلومات الدفع وقم بحل اختبار التحقق (الكابتشا) لإتمام عملية الشراء.",
+        "captcha_required_without_payment_information": "قم بحل اختبار التحقق (الكابتشا) لإتمام عملية الشراء.",
+        "invalid_expiry_date": "أدخل تاريخ انتهاء صلاحية صحيح",
+        "rejected_transaction": "تم رفض عملية الدفع. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
+        "three_d_secure_failed": "لم يتم التحقق من عملية الدفع. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
+        "cannot_verify": "لم يتم التحقق من تفاصيل الدفع الخاصة بك. يرجى مراجعة تفاصيل بطاقتك والمحاولة مرة أخرى.",
+        "paypal_over_capture": "تم تحديث إجمالي طلبك. ادفع باستخدام {{walletName}} لإتمام طلبك."
+      },
+      "shipping_errors": {
+        "payment_method_not_supported": "لا يمكنك استخدام طريقة الدفع هذه لـ %{country}. استخدم طريقة دفع مختلفة للشحن إلى هذا البلد.",
+        "unavailable_address_country": "الشحن غير متوفر في البلد الذي اخترته. استخدم عنوانًا مختلفًا للمتابعة",
+        "title": "الشحن غير متوفر",
+        "shipping_method": "لقد تغيرت خيارات الشحن لطلبك. يرجى مراجعة اختيارك.",
+        "unavailable_addresses_only_countries": "لا يمكن شحن طلبك إلا إلى {{countriesList}} . أضف عنوانًا جديدًا للمتابعة.",
+        "unavailable_selected_address_for_region": "الشحن غير متوفر لمنطقة {{region}} . اختر عنوانًا آخر للمتابعة.",
+        "unavailable_selected_address": "الشحن غير متوفر للعنوان المحدد"
+      },
+      "thank_you": {
+        "order_status_confirmed_with_installments_payment_return": "أعد انتباهك إلى مندوب المبيعات.",
+        "ready_for_pickup_description": "طلبك جاهز للاستلام. يرجى إحضار تأكيد الطلب عند استلامه.",
+        "order_updates_subscribe_to_email_notifications_failed": "لا يمكننا تخزين هذا البريد الإلكتروني للتحديثات. حاول مرة أخرى أو استخدم بريدًا إلكترونيًا آخر.",
+        "title": "شكراً لشرائك!",
+        "confirmation_email_sent_text": "تم إرسال بريد إلكتروني للتأكيد إلى %{email}",
+        "return_to_store_link_label": "تابع التسوق",
+        "print_link_label": "اطبع الإيصال",
+        "payment_information_title": "معلومات الدفع",
+        "shipping_information_title": "معلومات الشحن",
+        "page_title": "شكراً لك، %{display_name}!",
+        "page_title_no_name": "شكرًا لك!",
+        "purchase_order_number_title": "رقم أمر الشراء #%{purchase_order_number}",
+        "cancelled_page_title": "تم إلغاء الطلب",
+        "failed_pending_payment_page_title": "هناك مشكلة في عملية الدفع الخاصة بك",
+        "customer_information_title": "تفاصيل الطلب",
+        "contact_information_title": "معلومات الاتصال",
+        "billing_address_title": "عنوان الفواتير",
+        "company_location_title": "موقع",
+        "shipping_address_title": "عنوان الشحن",
+        "shipping_address_map_title": "خريطة جوجل تعرض موقع عنوان الشحن: %{address}",
+        "payment_method_title": "طريقة الدفع",
+        "payment_method_not_charged": "لم يتم تحصيل رسوم",
+        "shipping_method_title": "طريقة الشحن",
+        "tracking_number": "عدد تتبع:",
+        "company_tracking_number": "رقم تتبع شركة %{company}:",
+        "estimated_arrival": "تاريخ التسليم المتوقع: ",
+        "estimated_delivery": "تقدير موعد التسليم الحالي: ",
+        "re-order": "أعد طلب نفس المنتجات",
+        "confirmed": "مؤكد",
+        "confirmed_items_count": "تم تأكيد %{confirmed_count} من أصل %{total_count} عنصرًا",
+        "items_fulfilled_by_store": {
+          "one": "ستأتي المنتجات التي اشتريتها من %{remote_shop_name}.",
+          "other": "المنتجات التي اشتريتها ستأتي من متاجر أخرى."
+        },
+        "gift_card_confirmation_by_text": "إذا لم تستلم الرسالة، فأعد إرسالها أو اتصل بنا.",
+        "gift_card_confirmation_by_email": "إذا لم تستلمها، فأعد إرسال البريد الإلكتروني أو اتصل بنا.",
+        "gift_card_title": "بطاقات الهدايا",
+        "resend_gift_cards": "إعادة إرسال بطاقات الهدايا",
+        "thank_you_title": "تم تأكيد طلبك",
+        "thank_you_title_payment": "تم تأكيد عملية الدفع الخاصة بك",
+        "thank_you_title_review": "تم إرسال طلبك للمراجعة",
+        "thank_you_title_payments_app_pending_default": "تتم معالجة دفعتك",
+        "thank_you_title_payments_app_pending_buyer_action_required": "تم استلام طلبك",
+        "thank_you_title_payments_app_failed_pending_payment": "لم يتم إتمام عملية الدفع",
+        "thank_you_confirmed_with_email_description": {
+          "single_store": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريباً",
+          "multi_store": "ستتلقى رسائل تأكيد منفصلة من كل متجر قريباً"
+        },
+        "thank_you_confirmed_with_phone_description": {
+          "single_store": "ستتلقى رسالة تأكيد نصية قريباً",
+          "multi_store": "ستتلقى رسائل تأكيد منفصلة من كل متجر قريباً"
+        },
+        "thank_you_confirmed_with_email_and_phone_description": {
+          "single_store": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريباً",
+          "multi_store": "ستتلقى رسائل تأكيد منفصلة من كل متجر قريباً"
+        },
+        "thank_you_confirmed_order_with_email": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك قريباً.",
+        "thank_you_confirmed_order_with_phone": "ستتلقى رسالة نصية للتأكيد تحتوي على رقم طلبك قريباً.",
+        "thank_you_confirmed_order_with_email_and_phone": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك قريباً.",
+        "thank_you_confirmed_orders_with_email": "ستتلقى رسائل تأكيد منفصلة عبر البريد الإلكتروني تحتوي على أرقام طلبك قريباً",
+        "thank_you_confirmed_orders_with_phone": "ستتلقى رسائل تأكيد منفصلة تحتوي على أرقام طلبك قريباً",
+        "thank_you_confirmed_orders_with_email_and_phone": "ستتلقى رسائل تأكيد منفصلة عبر البريد الإلكتروني تحتوي على أرقام طلبك قريباً",
+        "thank_you_confirmed_order_with_email_payment": "لقد قمت بدفع مبلغ مقابل طلبك %{date}.",
+        "thank_you_confirmed_order_with_phone_payment": "لقد قمت بدفع مبلغ مقابل طلبك %{date}.",
+        "thank_you_confirmed_order_with_email_and_phone_payment": "لقد قمت بدفع مبلغ مقابل طلبك %{date}.",
+        "thank_you_confirmed_order_with_email_pick_up": "ستتلقى رسالة بريد إلكتروني عندما يكون طلبك جاهزًا للاستلام.",
+        "thank_you_confirmed_order_with_phone_pick_up": "ستتلقى رسالة نصية عندما يكون طلبك جاهزًا للاستلام.",
+        "thank_you_confirmed_order_with_email_and_phone_pick_up": "ستتلقى رسالة بريد إلكتروني عندما يكون طلبك جاهزًا للاستلام.",
+        "thank_you_confirmed_order_with_missing": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
+        "thank_you_confirmed_order_with_missing_payment": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
+        "thank_you_confirmed_order_with_missing_pick_up": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
+        "thank_you_confirmed_order_with_draft": "سنبلغك إذا احتجنا إلى مزيد من المعلومات أو عند تأكيد طلبك.",
+        "thank_you_confirmed_order_with_draft_payment": "سنبلغك إذا احتجنا إلى مزيد من المعلومات أو عند تأكيد طلبك.",
+        "thank_you_confirmed_order_with_draft_pick_up": "سنبلغك إذا احتجنا إلى مزيد من المعلومات أو عند تأكيد طلبك.",
+        "thank_you_unconfirmed_items_heading": {
+          "one": "لم يتم تأكيد عنصر واحد",
+          "other": "بعض العناصر غير مؤكدة"
+        },
+        "thank_you_unconfirmed_items_description": {
+          "one": "لم يتم تحصيل أي رسوم منك مقابل هذا",
+          "other": "لم يتم تحصيل أي رسوم منك مقابل هذه"
+        },
+        "thank_you_item_label": {
+          "one": "%{count} عنصر",
+          "other": "%{count} عنصرًا"
+        },
+        "thank_you_from_shop": "من %{shop_name}",
+        "thank_you_from_other_store": "من متجر آخر",
+        "thank_you_payments_app_failed_pending_payment": "لم يتم تحصيل أي مبلغ مقابل طلبك. ارجع إلى سلة التسوق لمراجعة طلبك والدفع مرة أخرى.",
+        "thank_you_payments_app_failed_pending_payment_payment": "لم يتم تحصيل أي مبلغ مقابل طلبك. ارجع إلى سلة التسوق لمراجعة طلبك والدفع مرة أخرى.",
+        "thank_you_payments_app_failed_pending_payment_pick_up": "لم يتم تحصيل أي مبلغ مقابل طلبك. ارجع إلى سلة التسوق لمراجعة طلبك والدفع مرة أخرى.",
+        "thank_you_payments_app_pending_payment_description_default_with_missing": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
+        "thank_you_payments_app_pending_payment_description_default_with_missing_payment": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
+        "thank_you_payments_app_pending_payment_description_default_with_missing_pick_up": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك قريباً.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone_payment": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك قريباً.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone_pick_up": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك قريباً.",
+        "thank_you_payments_app_pending_payment_description_default_with_email": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك قريباً.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_payment": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك قريباً.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_pick_up": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك قريباً.",
+        "thank_you_payments_app_pending_payment_description_default_with_phone": "ستتلقى رسالة نصية للتأكيد تحتوي على رقم طلبك قريباً.",
+        "thank_you_payments_app_pending_payment_description_default_with_phone_payment": "ستتلقى رسالة نصية للتأكيد تحتوي على رقم طلبك قريباً.",
+        "thank_you_payments_app_pending_payment_description_default_with_phone_pick_up": "ستتلقى رسالة نصية للتأكيد تحتوي على رقم طلبك قريباً.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_missing": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_missing_payment": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_missing_pick_up": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_payment": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_pick_up": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_payment": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_pick_up": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تحتوي على رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone": "بعد إتمام عملية الدفع، ستتلقى رسالة نصية للتأكيد تحتوي على رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone_payment": "بعد إتمام عملية الدفع، ستتلقى رسالة نصية للتأكيد تحتوي على رقم طلبك.",
+        "announcement": {
+          "close": "يغلق",
+          "expand": "يوسع",
+          "collapse": "ينهار"
+        },
+        "login": "تسجيل الدخول",
+        "order_updates_submit_subscription": "يُقدِّم",
+        "track_your_order_link_text": "تتبع طلبك",
+        "order_updates_upcoming_step_prefix": "الخطوة التالية: ",
+        "out_for_delivery": "في طريقها للتسليم",
+        "attempted_delivery_local_title": "لم يتم التسليم",
+        "marker": {
+          "shipping": "عنوان الشحن"
+        },
+        "pick_up_in_store_marker": {
+          "shipping": "موقع الاستلام"
+        },
+        "gift_card_sent_confirmation": "تم إرسال بطاقات الهدايا",
+        "order_updates_title": "تحديثات الطلبات",
+        "failure": "لم يتم التسليم",
+        "fulfillment": {
+          "product_image_label": "صورة المنتج",
+          "unfulfilled_table_title": "المنتجات التي يتم تجهيزها للشحن",
+          "quantity_label": "كمية",
+          "description_label": "وصف",
+          "fulfilled_table_title": "محتويات هذه الشحنة"
+        },
+        "other_options": "خيارات أخرى",
+        "delivered": "تم التوصيل",
+        "breadcrumbs_submitted": "مُقَدَّم",
+        "breadcrumbs_in_review": "مراجعة",
+        "breadcrumbs_confirmed": "مؤكد",
+        "out_for_delivery_local_description_html": "سيصل طلبك قريباً.",
+        "delivered_title": "تم تسليم طلبك",
+        "delivered_local_title": "تم تسليم طلبك",
+        "choose_payment_method_later": "اختر طريقة الدفع لاحقًا",
+        "picked_up_title": "تم استلام طلبك",
+        "login_not_customer_html": "ليس %{name}؟ يمكنك %{link}",
+        "cancelled_title": "تم إلغاء طلبك",
+        "order_updates_subscribe_to_email_notifications": "احصل على تحديثات الشحن عبر البريد الإلكتروني",
+        "order_updates_subscribe_to_phone_notifications": "احصل على تحديثات الشحن عبر الرسائل النصية",
+        "qr_code": {
+          "send_link_to_phone": "أو أرسل رابطًا إلى هاتفك"
+        },
+        "shop_qr_with_sms_upsell": {
+          "sms": {
+            "title": "أو أرسل رابطًا إلى هاتفك"
+          },
+          "qr_code": {
+            "title": "امسح ضوئيًا باستخدام هاتفك"
+          }
+        },
+        "gift_card_email_title": {
+          "one": "تم إرسال بطاقة الهدية عبر البريد الإلكتروني",
+          "other": "تم إرسال بطاقات الهدايا عبر البريد الإلكتروني"
+        },
+        "in_transit": "في طريقها",
+        "contact_us": "اتصل بنا",
+        "contact_us_lowercase": "اتصل بنا",
+        "missing_shipping_address_banner": {
+          "contact_us": "اتصل بنا",
+          "text_html": "أضف عنوانك إلى %{contact_us}"
+        },
+        "ready_for_delivery_title": "طلبك جاهز للتسليم",
+        "failed_title": "لم يتم تسليم طلبك",
+        "login_title": "سجّل الدخول لعرض جميع تفاصيل الطلب",
+        "gift_card_text_title": {
+          "one": "تم إرسال بطاقة الهدية عبر رسالة نصية"
+        },
+        "order_updates_past_step_prefix": "الخطوة السابقة: ",
+        "let_us_know": "أخبرنا بذلك",
+        "order_number_label": "رقم الطلب",
+        "view_business_customer_account": "عرض الحساب",
+        "subscriptions_management": {
+          "title": "الاشتراك"
+        },
+        "resend_gift_cards_by_email": "أعد إرسال البريد الإلكتروني",
+        "vat_invoices": {
+          "title": "فواتير ضريبة القيمة المضافة"
+        },
+        "confirmed_title": "تم تأكيد طلبك",
+        "updated_time": "تم التحديث منذ %{time_ago}",
+        "non_shippable_title": "تم إكمال طلبك",
+        "login_reorder_link_text": {
+          "other": "اشتر هذه المنتجات أيضًا",
+          "one": "اشتر هذا المنتج أيضًا"
+        },
+        "unfulfilled_items_title": "الاستعداد للشحن",
+        "first_payment_complete": "تم إتمام الدفعة الأولى",
+        "gift_card_resent_confirmation": {
+          "other": "تم إعادة إرسال بطاقات الهدايا.",
+          "one": "تم إعادة إرسال بطاقة الهدية."
+        },
+        "verify_shop_account_confirmation": "تم حفظ تفاصيل الدفع",
+        "delivery_information_label": "معلومات التوصيل:",
+        "company_location_section_title": "الشركة والموقع",
+        "order_status_payments_app_pending_payment_description_default_with_email_and_phone": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا. يمكنك تتبع طلبك باستخدام تطبيق المتجر.",
+        "order_status_payments_app_pending_payment_description_default_with_email_and_phone_payment": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا. يمكنك تتبع طلبك باستخدام تطبيق المتجر.",
+        "order_status_payments_app_pending_payment_description_default_with_email_and_phone_pick_up": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا. يمكنك تتبع طلبك باستخدام تطبيق المتجر.",
+        "order_status_payments_app_pending_payment_description_default_with_email": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا. يمكنك تتبع طلبك باستخدام تطبيق المتجر.",
+        "order_status_payments_app_pending_payment_description_default_with_email_payment": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا. يمكنك تتبع طلبك باستخدام تطبيق المتجر.",
+        "order_status_payments_app_pending_payment_description_default_with_email_pick_up": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا. يمكنك تتبع طلبك باستخدام تطبيق المتجر.",
+        "order_status_payments_app_pending_payment_description_default_with_phone": "ستتلقى رسالة تأكيد قريباً. يمكنك تتبع طلبك باستخدام تطبيق المتجر.",
+        "order_status_payments_app_pending_payment_description_default_with_phone_payment": "ستتلقى رسالة تأكيد قريباً. يمكنك تتبع طلبك باستخدام تطبيق المتجر.",
+        "order_status_payments_app_pending_payment_description_default_with_phone_pick_up": "ستتلقى رسالة تأكيد قريباً. يمكنك تتبع طلبك باستخدام تطبيق المتجر.",
+        "shop_phone_description": "ستتلقى رسالة نصية تحتوي على رابط لتطبيق المتجر لمساعدتك في تتبع طلبك.",
+        "attempted_delivery_local_description_html": "لم نتمكن من توصيل طلبك. لتحديد موعد توصيل آخر، يرجى التواصل معنا.",
+        "login_description_phone": "يمكنك العثور على رقم طلبك في الإيصال الذي استلمته عبر رسالة نصية.",
+        "cancelled_description": "تم إلغاء طلبك بتاريخ %{date}. تواصل معنا إذا كانت لديك أي أسئلة.",
+        "gift_card_resend_failure": {
+          "other": "حدثت مشكلة في إعادة إرسال بطاقات الهدايا الخاصة بك. حاول مرة أخرى أو اتصل بنا."
+        },
+        "order_status_confirmed_order_with_email_payment": "لقد قمت بدفع مبلغ مقابل طلبك %{date}.",
+        "order_status_confirmed_order_with_phone_payment": "لقد قمت بدفع مبلغ مقابل طلبك %{date}.",
+        "order_status_confirmed_order_with_email_and_phone_payment": "لقد قمت بدفع مبلغ مقابل طلبك %{date}.",
+        "order_updates_description_html": "سيتم إرسال التحديثات إلى %{customer_contact}",
+        "in_transit_description": "ستتلقى تحديثات حول تقدم المشروع.",
+        "no_tracking_number": "لا يوجد رقم تتبع لهذا الطلب.",
+        "attempted_delivery_title": "تمت محاولة توصيل طلبك",
+        "failed_contact_merchant": "اتصل بشركة %{company} لترتيب عملية التسليم.",
+        "customer_information_hidden_fields_message": "قم بتسجيل الدخول لعرض جميع معلومات العملاء.",
+        "order_updates_description_missing": "أنت لا تتلقى تحديثات الشحن.",
+        "thank_you_ready_for_picked_up": "تم استلام طلبك من %{address}."
+      },
+      "shop_policies": {
+        "terms_and_policies": "الشروط والسياسات",
+        "policy_label": "سياسة",
+        "contact_information": "اتصال",
+        "cookie_preferences": "ملفات تعريف الارتباط",
+        "select_policy_label": "اختر سياسة",
+        "terms_of_service": "شروط الخدمة",
+        "refund_policy": "سياسة الاسترداد",
+        "terms_of_sale": "شروط البيع",
+        "subscription_policy": "الإلغاءات",
+        "purchase_options_cancellation_policy": "الإلغاءات",
+        "policies_label": "السياسات",
+        "shipping_policy": "شحن",
+        "legal_notice": "إشعار قانوني",
+        "purchase_options_policy": "سياسة خيارات الشراء"
+      },
+      "remote_policies": {
+        "unavailable_policy": "لم يتم تقديم أي سياسة (%{policy_name}) لهذا المتجر. لمزيد من المعلومات، يرجى الاتصال بـ (%{shop_name}) مباشرةً."
+      },
+      "throttle": {
+        "too_many_attempts": {
+          "description": "حاول مرة أخرى بعد بضع دقائق"
+        },
+        "title": "طابور",
+        "inventory": {
+          "sold_out": {
+            "link": "العودة إلى المتجر",
+            "heading": "نفدت الكمية في سلة التسوق الخاصة بك",
+            "storefront_body": "ارجع إلى المتجر لمواصلة التسوق"
+          },
+          "partial_inventory_banner": "بعض المنتجات الموجودة في سلة التسوق الخاصة بك نفدت من المخزون ولن تكون متاحة للشراء عند إتمام عملية الدفع."
+        },
+        "cart_summary_heading": "سلة التسوق الخاصة بك",
+        "merchandise": {
+          "available": "متاح",
+          "sold_out": "نفذ"
+        },
+        "line_to_check_out": "أنت الآن في صف الدفع",
+        "time_to_checkout_title": "حان وقت التسوق - {{shopName}}",
+        "estimated_wait_time": {
+          "less_than_one": "مدة الانتظار المتوقعة: أقل من دقيقة"
+        }
+      },
+      "cart_checkout_validation": {
+        "runtime_error": "حدثت مشكلة أثناء معالجة طلبك. يرجى الاتصال بصاحب المتجر."
+      },
+      "error_page": {
+        "embed_errors": {
+          "not_authorized": "فشلت عملية التحقق من الهوية. تحقق من بيانات اعتماد التطبيق الخاصة بك",
+          "unrecoverable_failure": "تعذر تحميل صفحة الدفع. حاول مرة أخرى",
+          "invalid_cart": "لم تعد سلة التسوق صالحة",
+          "killswitch_enabled": "عملية الدفع غير متاحة مؤقتًا",
+          "cart_completed": "تم إتمام عملية الدفع هذه بالفعل"
+        },
+        "terminal": {
+          "action": {
+            "cta": "تحديث الصفحة"
+          }
+        }
+      },
+      "local_pickup": {
+        "pickup_all_items": "استلم جميع الأغراض",
+        "cancel": "يلغي",
+        "toggle_location": "تغيير الموقع",
+        "no_stores_found": "لم يتم العثور على متاجر",
+        "all_stores_far_away": {
+          "ship_to_address_link": "عنوان الشحن",
+          "change_location_link": "غيّر موقعك"
+        },
+        "selected_pickup_option_no_longer_available": {
+          "ship_to_address_link": "عنوان الشحن"
+        },
+        "your_location": "موقعك",
+        "paginator": {
+          "previous": "الصفحة السابقة",
+          "next": "الصفحة التالية",
+          "accessibility_label": "ترقيم صفحات الاستلام المحلي"
+        },
+        "or": "أو",
+        "reveal_more_label": {
+          "one": "عرض %{count} موقعًا إضافيًا",
+          "other": "عرض %{count} موقعًا إضافيًا"
+        },
+        "search_button": "ابحث عن المتاجر",
+        "could_not_resolve_address": "لم يتم العثور على عنوانك. حاول مرة أخرى أو استخدم عنوانًا مختلفًا"
+      },
+      "wallets": {
+        "place_order": "قم بتقديم الطلب",
+        "redirection_notice": "سيتم تحويلك إلى {{walletName}} لإتمام عملية الشراء",
+        "errors": {
+          "discount_code": "لا يمكن تطبيق رمز الخصم هذا. راجع الرمز وحاول مرة أخرى.",
+          "terminal": "حدثت مشكلة في {{walletName}} ، يرجى استخدام طريقة دفع أخرى.",
+          "outdated": {
+            "payment_terms": "لقد تغيرت شروط الدفع. راجع طلبك",
+            "shipping_method": "لقد تغيرت خيارات الشحن لطلبك. يرجى مراجعة اختيارك."
+          },
+          "processing_error_checkout_as_guest": "حدثت مشكلة أثناء معالجة دفعتك. حاول مرة أخرى أو {{checkout_as_guest_link}} .",
+          "formatting": {
+            "address_too_long": "سطر العنوان طويل جدًا",
+            "name_contains_emojis": "احذف الرموز التعبيرية من اسمك",
+            "postal_code_contains_emoji": "احذف الرموز التعبيرية من الرمز البريدي الخاص بك",
+            "last_name_too_long": "يحتوي اسم العائلة على عدد كبير جدًا من الأحرف"
+          },
+          "select_different_shipping_address_to_resolve_errors": "عنوان الشحن الخاص بك غير صالح. اختر عنوانًا مختلفًا أو استخدم عنوانًا جديدًا.",
+          "unavailable": {
+            "title": "{{walletName}} غير متوفر",
+            "description": "{{walletName}} غير متوفر. استخدم طريقة دفع أخرى أو حاول مرة أخرى لاحقاً."
+          },
+          "unsupported": {
+            "postal_code": "هذا الموقع غير مدعوم",
+            "address": "لا يمكن للتاجر التوصيل إلى هذا العنوان"
+          },
+          "invalid": {
+            "billing_must_match_shipping": "يجب أن يتطابق عنوان الشحن",
+            "emirate": "أدخل إمارة صالحة",
+            "billing_phone": "أدخل عنوان فوترة صحيحًا ورقم هاتف",
+            "reduction_code": "أدخل رمز خصم صالح أو بطاقة هدية"
+          },
+          "missing": {
+            "billing_city": "أدخل مدينة عنوان الفوترة",
+            "billing_first_name": "أدخل اسمك الأول في عنوان الفوترة",
+            "city": "ادخل مدينة",
+            "billing_address1": "أدخل عنوان الفوترة",
+            "country": "اختر بلدًا/منطقة",
+            "phone": "أدخل رقم الهاتف",
+            "billing_province": "حدد الولاية / المقاطعة لعنوان الفوترة",
+            "billing_zip": "أدخل الرمز البريدي لعنوان الفاتورة"
+          },
+          "detour": {
+            "stock_problems": "بعض المنتجات لم تعد متوفرة. أغلق {{walletName}} وحاول مرة أخرى.",
+            "queue": "لقد تم وضعك في قائمة انتظار الدفع. أغلق {{walletName}} للمتابعة."
+          }
+        },
+        "scrim": {
+          "continue_purchase_in_window": "أكمل عملية الشراء في نافذة {{walletName}}",
+          "and_return_to_checkout": "ثم العودة إلى صفحة الدفع",
+          "cancel": "يلغي"
+        },
+        "return_to_store": "العودة إلى المتجر",
+        "shipping_line_label": "شحن",
+        "logged_in": "متصل بـ {{email}}",
+        "call_to_action": "ادفع باستخدام {{walletName}}"
+      },
+      "taxes": {
+        "vat_number": {
+          "domestic_order": "يُطبق الإعفاء من ضريبة القيمة المضافة العكسية على الطلبات العابرة للحدود داخل الاتحاد الأوروبي فقط. أما الطلبات المحلية فتُفرض عليها ضريبة القيمة المضافة القياسية.",
+          "status": {
+            "invalid_format": {
+              "at": "تحتوي أرقام ضريبة القيمة المضافة في النمسا على AT و9 أحرف",
+              "be": "تحتوي أرقام ضريبة القيمة المضافة في بلجيكا على BE و10 أحرف",
+              "bg": "تتكون أرقام ضريبة القيمة المضافة في بلغاريا من BG و9-10 أحرف",
+              "hr": "تتكون أرقام ضريبة القيمة المضافة في كرواتيا من HR و11 حرفًا",
+              "cy": "تتكون أرقام ضريبة القيمة المضافة في قبرص من CY و9 أحرف",
+              "cz": "تحتوي أرقام ضريبة القيمة المضافة في جمهورية التشيك على CZ و8-10 أحرف",
+              "dk": "تتكون أرقام ضريبة القيمة المضافة في الدنمارك من DK و8 أحرف",
+              "ee": "تحتوي أرقام ضريبة القيمة المضافة في إستونيا على EE و9 أحرف",
+              "fi": "تحتوي أرقام ضريبة القيمة المضافة في فنلندا على FI و8 أحرف",
+              "fr": "تتكون أرقام ضريبة القيمة المضافة في فرنسا من FR و11 حرفًا",
+              "de": "تتكون أرقام ضريبة القيمة المضافة في ألمانيا من DE و9 أحرف",
+              "gr": "تحتوي أرقام ضريبة القيمة المضافة في اليونان على EL و9 أحرف",
+              "hu": "تحتوي أرقام ضريبة القيمة المضافة في المجر على الرمز HU و8 أحرف",
+              "ie": "تحتوي أرقام ضريبة القيمة المضافة في أيرلندا على IE و8-9 أحرف",
+              "it": "تحتوي أرقام ضريبة القيمة المضافة في إيطاليا على IT و11 حرفًا",
+              "lv": "تتكون أرقام ضريبة القيمة المضافة في لاتفيا من LV و11 حرفًا",
+              "lt": "تحتوي أرقام ضريبة القيمة المضافة في ليتوانيا على LT و9-12 حرفًا",
+              "lu": "تتكون أرقام ضريبة القيمة المضافة في لوكسمبورغ من LU و8 أحرف",
+              "mt": "تتكون أرقام ضريبة القيمة المضافة في مالطا من MT و8 أحرف",
+              "nl": "تتكون أرقام ضريبة القيمة المضافة في هولندا من NL و12 حرفًا",
+              "pl": "تحتوي أرقام ضريبة القيمة المضافة في بولندا على PL و10 أحرف",
+              "pt": "تحتوي أرقام ضريبة القيمة المضافة في البرتغال على PT و9 أحرف",
+              "ro": "تتكون أرقام ضريبة القيمة المضافة في رومانيا من RO و10 أحرف",
+              "sk": "تحتوي أرقام ضريبة القيمة المضافة في سلوفاكيا على SK و10 أحرف",
+              "si": "تتكون أرقام ضريبة القيمة المضافة في سلوفينيا من النظام الدولي للوحدات (SI) و8 أحرف.",
+              "es": "تتكون أرقام ضريبة القيمة المضافة في إسبانيا من ES و9 أحرف",
+              "se": "تحتوي أرقام ضريبة القيمة المضافة في السويد على الرمز SE و12 حرفًا",
+              "gb": "تتكون أرقام ضريبة القيمة المضافة في المملكة المتحدة من GB أو XI و5-12 حرفًا"
+            },
+            "invalid_number": {
+              "at": "أدخل رقم ضريبة القيمة المضافة النمساوي الصحيح",
+              "be": "أدخل رقم ضريبة القيمة المضافة البلجيكي الصحيح",
+              "bg": "أدخل رقم ضريبة القيمة المضافة البلغاري الصحيح",
+              "hr": "أدخل رقم ضريبة القيمة المضافة الكرواتية الصحيح",
+              "cy": "أدخل رقم ضريبة القيمة المضافة القبرصي الصحيح",
+              "cz": "أدخل رقم ضريبة القيمة المضافة التشيكي الصحيح",
+              "dk": "أدخل رقم ضريبة القيمة المضافة الدنماركي الصحيح",
+              "ee": "أدخل رقم ضريبة القيمة المضافة الإستوني الصحيح",
+              "fi": "أدخل رقم ضريبة القيمة المضافة الفنلندي الصحيح",
+              "fr": "أدخل رقم ضريبة القيمة المضافة الفرنسي الصحيح",
+              "de": "أدخل رقم ضريبة القيمة المضافة الألماني الصحيح",
+              "gr": "أدخل رقم ضريبة القيمة المضافة اليوناني الصحيح",
+              "hu": "أدخل رقم ضريبة القيمة المضافة الصحيح في المجر",
+              "ie": "أدخل رقم ضريبة القيمة المضافة الأيرلندي الصحيح",
+              "it": "أدخل رقم ضريبة القيمة المضافة الإيطالي الصحيح",
+              "lv": "أدخل رقم ضريبة القيمة المضافة الصحيح في لاتفيا",
+              "lt": "أدخل رقم ضريبة القيمة المضافة الصحيح في ليتوانيا",
+              "lu": "أدخل رقم ضريبة القيمة المضافة الصحيح في لوكسمبورغ",
+              "mt": "أدخل رقم ضريبة القيمة المضافة الصحيح في مالطا",
+              "nl": "أدخل رقم ضريبة القيمة المضافة الهولندي الصحيح",
+              "pl": "أدخل رقم ضريبة القيمة المضافة البولندي الصحيح",
+              "pt": "أدخل رقم ضريبة القيمة المضافة البرتغالي الصحيح",
+              "ro": "أدخل رقم ضريبة القيمة المضافة الروماني الصحيح",
+              "sk": "أدخل رقم ضريبة القيمة المضافة الصحيح في سلوفاكيا",
+              "si": "أدخل رقم ضريبة القيمة المضافة الصحيح في سلوفينيا",
+              "es": "أدخل رقم ضريبة القيمة المضافة الإسباني الصحيح",
+              "se": "أدخل رقم ضريبة القيمة المضافة السويدي الصحيح",
+              "gb": "أدخل رقم ضريبة القيمة المضافة الصحيح في المملكة المتحدة"
+            },
+            "service_unavailable": "خدمة التحقق غير متوفرة",
+            "service_error": "خدمة التحقق غير متوفرة"
+          },
+          "field": {
+            "label": "رقم ضريبة القيمة المضافة (اختياري)",
+            "tooltip": "يتحقق من رقم ضريبة القيمة المضافة ويطبق تلقائيًا آلية الاحتساب العكسي على الطلبات عند استيفاء الشروط."
+          },
+          "add": "أضف رقم ضريبة القيمة المضافة",
+          "vaulted": "رقم ضريبة القيمة المضافة: %{number}",
+          "badge": "رقم ضريبة القيمة المضافة: %{number}"
+        },
+        "tax_details": "تفاصيل ضريبية إضافية"
+      },
+      "payment_gateway": {
+        "draft_order_payment_due_on_fulfillment": "سيصبح المبلغ مستحق الدفع بمجرد تأكيد طلبك وتنفيذه.",
+        "draft_order_deposit_due_later": "سيُستحق مبلغ {{depositAmount}} عند تأكيد طلبك. أما المبلغ المتبقي فسيكون وفقًا لشروط {{translatedName}} .",
+        "draft_order_deposit_due_on_fulfillment": "سيتم دفع مبلغ {{depositAmount}} عند تأكيد طلبك. أما المبلغ المتبقي فسيتم دفعه عند إتمام طلبك.",
+        "login_prompt": {
+          "no_access": {
+            "link": "تسجيل الدخول"
+          }
+        },
+        "deferred_payment_label": "اختر طريقة الدفع لاحقًا",
+        "debit_card_label": "بطاقة الخصم",
+        "credit_card_label": "بطاقة إئتمان",
+        "bank_deposit_label": "إيداع بنكي",
+        "bank_account_label": "الحساب المصرفي",
+        "money_order_label": "حوالة بريدية",
+        "cash_on_delivery_label": "الدفع عند الاستلام (COD)",
+        "generic_payment_terms": "أنت ملتزم بشروط {{translatedName}} . سيستحق دفع المبلغ في {{dueDate}} .",
+        "direct_payment_terms": "أنت توافق على شروط {{translatedName}} . سيتم خصم المبلغ من بطاقتك في {{dueDate}} .",
+        "order_deposit_due_on_fixed_date": "{{depositAmount}} مستحق اليوم. أما الرصيد المتبقي فسيكون مستحقاً في {{dueDate}} .",
+        "fixed_payment_label": "سيستحق دفع المبلغ في {{dueDate}} .",
+        "fixed_direct_payment_terms": "سيتم خصم المبلغ من بطاقتك في {{dueDate}} ."
+      },
+      "note": {
+        "length_exceeds_maximum": "قلل حجم الملاحظة إلى 5000 حرف أو أقل."
+      },
+      "offsite_payment_failed": {
+        "title": "فشلت عملية الدفع خارج الموقع",
+        "payment_not_processed_title": "فشلت عملية الدفع",
+        "payment_not_processed_text": "حاول مسح رمز الاستجابة السريعة مرة أخرى. إذا استمرت المشكلة، فأبلغ موظفينا وجرّب طريقة دفع أخرى.",
+        "payment_link_expired_title": "انتهت صلاحية رابط الدفع",
+        "payment_link_expired_text": "حاول مسح رمز الاستجابة السريعة مرة أخرى."
+      },
+      "one": {
+        "errors": {
+          "merchandise": {
+            "gift_card_price_must_be_greater_than_zero": "يجب أن يكون سعر بطاقة الهدية أكبر من 0.",
+            "gift_card_price_must_not_exceed_limit": "يجب ألا يتجاوز سعر بطاقة الهدية %{gift_card_limit}.",
+            "subtotal_limit_reached": "تم الوصول إلى الحد الأقصى لقيمة بنود الفاتورة.",
+            "signature_mismatch": "عدم تطابق توقيع البضائع للسطر %{stable_id}."
+          }
+        }
+      },
+      "remote": {
+        "errors": {
+          "only_remote_merchandise_lines": "لا تحتوي صفحة الدفع إلا على منتجات عن بُعد. يلزم إعادة توجيهك إلى المتجر عن بُعد لإتمام عملية الدفع.",
+          "currency_mismatch": "لا يمكن إضافة هذا المنتج إلى سلة التسوق الخاصة بك لأنه من متجر يستخدم عملة مختلفة.",
+          "currency_mismatch_removal": "تمت إزالة أحد المنتجات من سلة التسوق الخاصة بك لأنه من متجر يستخدم عملة مختلفة.",
+          "max_remote_shops_exceeded": "لا يمكن إضافة هذا المنتج لأن سلة التسوق الخاصة بك تحتوي بالفعل على الحد الأقصى من المنتجات من متاجر أخرى."
+        }
+      },
+      "units": {
+        "milligram": "ملغ",
+        "kilogram": "كيلوغرام",
+        "milliliter": "مل",
+        "cubic_meter": "م³",
+        "millimeter": "مم",
+        "centimeter": "سم",
+        "square_meter": "م²",
+        "ounce": "أونصة",
+        "pound": "رطل",
+        "fluid_ounce": "أونصة سائلة",
+        "pint": "نقطة",
+        "quart": "كيو تي",
+        "gallon": "غال",
+        "inch": "في",
+        "foot": "قدم",
+        "yard": "يارد",
+        "square_foot": "قدم مربع",
+        "item": "غرض"
+      },
+      "memberships": {
+        "delivery_promise_unfulfillable": "العنوان غير مدعوم للعضوية الحالية.",
+        "items_split_across_locations_unsupported": "خدمة التوصيل السريع غير متاحة لطلبك. تم تحديث خيارات الشحن الخاصة بك."
+      },
+      "editor": {
+        "navigation": {
+          "store_logo_accessibility_label": "انتقل إلى المتجر الإلكتروني"
+        }
+      },
+      "tooltip": {
+        "accessibility_label_context": "مزيد من المعلومات حول %{context}",
+        "additional_payment_methods": "طرق دفع إضافية"
+      },
+      "required_extensions": {
+        "errors": {
+          "interaction_required": "يلزم إجراء تفاعل إضافي لإتمام عملية الدفع."
+        }
+      },
+      "contact": {
+        "email_label": "بريد إلكتروني",
+        "email_placeholder": "بريد إلكتروني",
+        "county_label": "مقاطعة",
+        "county_placeholder": "مقاطعة",
+        "state_label": "ولاية",
+        "state_placeholder": "ولاية",
+        "region_label": "منطقة",
+        "region_placeholder": "منطقة",
+        "phone_label": "هاتف",
+        "phone_placeholder": "هاتف",
+        "address_title": "عنوان",
+        "contact_method_title": "اتصال",
+        "company_label": "شركة",
+        "address1_label": "عنوان",
+        "emirate_label": "إمارة",
+        "emirate_placeholder": "إمارة",
+        "optional_phone_label": "الهاتف (اختياري)",
+        "email_rollup_accessibility_label": "خيارات البريد الإلكتروني",
+        "country_label": "البلد/المنطقة",
+        "region_none": "لا شيء محدد",
+        "phone_rollup_accessibility_label": "خيارات الهاتف",
+        "city_label": "مدينة",
+        "last_name_label": "اسم العائلة",
+        "email_or_phone_label": "البريد الإلكتروني أو رقم الهاتف المحمول",
+        "email_or_phone_placeholder": "البريد الإلكتروني أو رقم الهاتف المحمول",
+        "optional_company_attention_label": "الشركة/الانتباه (اختياري)",
+        "suburb_label": "ضاحية",
+        "title": "معلومة",
+        "first_name_label": "الاسم الأول",
+        "prefecture_label": "المحافظة",
+        "prefecture_placeholder": "المحافظة",
+        "governorate_label": "محافظة",
+        "governorate_placeholder": "محافظة",
+        "postal_code_label": "رمز بريدي",
+        "postal_code_placeholder": "رمز بريدي",
+        "optional_address2_label": "شقة، جناح، إلخ. (اختياري)",
+        "civic_number_warning": "أضف رقم المنزل إن وجد",
+        "change_company_location_link_label": "تغيير موقع الشركة",
+        "ship_to_company": "الشحن إلى {{companyName}}",
+        "optional_first_name_label": "الاسم الأول (اختياري)",
+        "address2_label": "شقة، جناح، إلخ.",
+        "optional_postal_code_label": "الرمز البريدي (اختياري)"
+      },
+      "stock": {
+        "price_column_header": "سعر",
+        "status_column_header": "حالة",
+        "remove": "يزيل",
+        "reduced_label": "مخفض",
+        "page_title": "مشاكل المخزون",
+        "remove_from_cart_button_label": "إزالة من سلة التسوق",
+        "item_label": {
+          "one": "{{count}} عنصرًا"
+        },
+        "unpurchasable_product": {
+          "status_column_header": "غير متوفر",
+          "title": "منتج غير قابل للشراء"
+        },
+        "unpurchasable_product_generic": {
+          "status_column_header": "غير متوفر",
+          "title": "منتج غير قابل للشراء"
+        },
+        "price_update": {
+          "updated_price": "المنتج المحدث",
+          "title": "تحديث الأسعار"
+        },
+        "unshippable_product": {
+          "status_column_header": "لا يوجد توصيل",
+          "title": "لا تتوفر خدمة التوصيل",
+          "header": {
+            "other": "لا تتوفر خدمة التوصيل لـ %{count} منتجًا"
+          }
+        },
+        "items_unavailable_notice": "بعض المنتجات لم تعد متوفرة.",
+        "title": "إنتهى من المخزن",
+        "unfulfillable_product": {
+          "title": "خدمة التوصيل غير متوفرة"
+        },
+        "quantity_update": {
+          "description": "لقد تغيرت الكميات المتاحة لهذه المنتجات وتم تحديثها في سلة التسوق الخاصة بك."
+        },
+        "out_of_stock": {
+          "description": "هذه المنتجات لم تعد متوفرة وتمت إزالتها من سلة التسوق الخاصة بك.",
+          "items_unavailable": "بعض المنتجات لم تعد متوفرة وتمت إزالتها من سلة التسوق الخاصة بك."
+        }
+      },
+      "post_purchase": {
+        "components": {
+          "close": "يغلق",
+          "submit": "يُقدِّم",
+          "expand": "عرض المزيد",
+          "processing": "يعالج…"
+        },
+        "page_title": "بعد الشراء",
+        "title": "بعد الشراء"
+      },
+      "review": {
+        "item_header": {
+          "value": "قيمة",
+          "section": "قسم",
+          "change_value": "تغيير القيمة"
+        },
+        "title": "مراجعة",
+        "blocks": {
+          "contact_method_title": "اتصال",
+          "billing_address_title": "الفواتير",
+          "shipping_address_title": "سافر على متن سفينة لِـ",
+          "change_link_label": "يتغير",
+          "shipping_method_title": "طريقة الشحن",
+          "change_purchase_order_number_label": "تغيير رقم أمر الشراء",
+          "company_location": "موقع الشركة",
+          "purchase_order_number_title": "رقم أمر الشراء",
+          "due_after_order_reviewed_html": "يُستحق الدفع بعد مراجعة الطلب",
+          "payment_method_saved_company_location": "احفظ البطاقة لهذا الموقع",
+          "pick_up_in_store_shipping_method_html": "الاستلام من المتجر · %{location_name}",
+          "no_address": "(بدون عنوان)",
+          "change_billing_address_link_label": "تغيير عنوان الفواتير",
+          "change_company_location_link_label": "تغيير موقع الشركة",
+          "change_shipping_address_link_label": "تغيير عنوان الشحن",
+          "change_shipping_method_link_label": "تغيير طريقة الشحن",
+          "change_delivery_method_link_label": "تغيير طريقة التسليم",
+          "change_payment_method_link_label": "تغيير طريقة الدفع"
+        },
+        "account_more_actions": "إجراءات إضافية لهذا الحساب",
+        "block_title": "راجع معلوماتك"
+      },
+      "order_payment_collection": {
+        "changes_summary": {
+          "added": {
+            "one": "تمت الإضافة"
+          },
+          "subtracted": "تمت إزالة %{count}",
+          "return_line_item_removed": "تمت إزالة %{count} من الإرجاع"
+        },
+        "additional_payment_requested": "يلزم سداد مبلغ %{total_outstanding}"
+      },
+      "subscriptions": {
+        "recurring_total_intervals": {
+          "month": {
+            "one": "شهر",
+            "other": "%{count} أشهر"
+          },
+          "day": {
+            "other": "%{count} يومًا",
+            "one": "يوم"
+          },
+          "week": {
+            "one": "أسبوع"
+          },
+          "year": {
+            "one": "سنة"
+          }
+        },
+        "recurring_totals_with_policies": {
+          "first_cycles": {
+            "one": "الدفعة الأولى %{total_price}",
+            "other": "الدفعة الأولى %{count} دفعة %{total_price} لكل منها"
+          },
+          "following_cycles": "ثم %{total_price} كل %{interval}"
+        },
+        "recurring_totals": "%{total_price} كل %{interval}",
+        "recurring_totals_with_initial_order_shipping_discount_with_policies": {
+          "first_cycles": {
+            "one": "ثم يتم دفع مبلغ %{count} بقيمة %{total_price}"
+          }
+        }
+      },
+      "notice_banner": {
+        "all_violations_email_link": "بريد إلكتروني",
+        "individual_violations_title": {
+          "PaymentViolations": "عنوان الفواتير"
+        },
+        "editable_shipping_address_violations_email_link": "اتصل بنا",
+        "contact_information": {
+          "email_link": "اتصل بنا",
+          "header": "لتحديث معلوماتك، {{emailLink}} ."
+        },
+        "violations_title": "{{violation}} مفقود أو غير صالح",
+        "all_violations_content": "اتصل بنا أو راسلنا {{emailLink}} لتحديث هذه المعلومات وإكمال طلبك:",
+        "generic_processing_error": {
+          "title": "حدثت مشكلة أثناء معالجة طلبك"
+        }
+      },
+      "customer_account": {
+        "sign_in_link_label": "تسجيل الدخول",
+        "rollup_label": "حساب",
+        "have_an_account_label": "هل لديك حساب؟",
+        "save_my_information_label": "احفظ هذه المعلومات لاستخدامها في المرة القادمة",
+        "saved_address_option_description": {
+          "one": "لديك {{count}} عنوان محفوظ.",
+          "other": "لديك {{count}} عنوانًا محفوظًا."
+        },
+        "invalid_address": "العنوان المُختار غير صالح. %{update_address_link} أو اختر عنوانًا مختلفًا."
+      },
+      "billing": {
+        "billing_address_title": "مشروع قانون ل",
+        "delete": "يمسح",
+        "address_form": {
+          "cancel": "يلغي",
+          "save": "يحفظ",
+          "add_address": "إضافة عنوان"
+        },
+        "billing_address_rollup_accessibility_label": "بيل إلى خيارات",
+        "edit": "يحرر",
+        "address_more": "إجراءات إضافية لهذا العنوان",
+        "address_edit": "تعديل العنوان",
+        "add_address": "استخدم عنوانًا مختلفًا"
+      },
+      "payment_summary": {
+        "express_payment_gateway_label": "يعبر",
+        "manual_payment_gateway_label": "يدوي",
+        "billing_address_title": "عنوان الفواتير",
+        "free_label": "حر"
+      },
+      "vaulted": {
+        "change_button": "يتغير"
+      },
+      "pickup_point": {
+        "location_is_currently_closed": "مغلق",
+        "search_button": "يبحث",
+        "change": "تغيير الموقع",
+        "geolocation": {
+          "shared_location_button": "استخدم موقعي",
+          "errors": {
+            "permission_not_allowed": "اسمح بمشاركة موقعك."
+          }
+        },
+        "business_hours": "ساعات العمل",
+        "paginator": {
+          "previous_accessibility_label": "الصفحة السابقة",
+          "next_accessibility_label": "الصفحة التالية",
+          "selected_pickup_point_label": {
+            "one": "%{pickup_point_index} من %{count} نقطة",
+            "other": "%{pickup_point_index} من %{count} نقطة"
+          }
+        },
+        "or": "أو",
+        "selector_tab_map": "رسم خريطة",
+        "selector_tab_list": "قائمة",
+        "open_twenty_four_hours": "مفتوح 24/7",
+        "title": "نقطة الاستلام",
+        "no_pickup_points_found": "لم يتم العثور على نقاط استلام",
+        "selector_tabs": "محدد نقطة الالتقاط",
+        "no_pickup_points_near_location": "لم يتم العثور على نقاط استلام بالقرب من موقعك",
+        "pickup_unavailable_banner_title": {
+          "one": "لا توجد نقاط استلام متاحة لمنتجك",
+          "other": "لا توجد نقاط استلام متاحة لمنتجاتك"
+        },
+        "number_of_pickup_points_near_location": {
+          "one": "%{count} نقطة استلام بالقرب من موقعك",
+          "other": "عدد نقاط الاستلام القريبة من موقعك: %{count}"
+        }
+      },
+      "marketplaces": {
+        "legal_notice": {
+          "legal_text": "مراجعة"
+        }
+      },
+      "clipboard": {
+        "copied": "تم النسخ"
+      },
+      "company_location": {
+        "location_title": "موقع الشركة"
+      },
+      "field_errors": {
+        "address_address1_blank": "أدخل عنوانًا",
+        "address_generic_invalid": "إدخال غير صالح",
+        "address_company_contains_emojis": "لا يمكن للشركة أن تحتوي على رموز تعبيرية",
+        "address_zip_blocked_address": "هذا الموقع غير مدعوم",
+        "address_zip_not_supported": "هذا الموقع غير مدعوم",
+        "credit_card_expiry_invalid": "أدخل تاريخ انتهاء صلاحية صحيح",
+        "credit_card_year_invalid": "أدخل سنة انتهاء صلاحية صالحة",
+        "credit_card_start_invalid": "أدخل تاريخ بدء صلاحية البطاقة",
+        "credit_card_start_year_invalid": "أدخل سنة بدء صلاحية البطاقة",
+        "address_first_name_contains_emojis": "لا يمكن أن يحتوي الاسم الأول على رموز تعبيرية",
+        "address_last_name_contains_html_tags": "لا يمكن أن يحتوي اسم العائلة على وسوم HTML.",
+        "address_address1_contains_html_tags": "لا يمكن أن يحتوي العنوان 1 على وسوم HTML.",
+        "address_address2_contains_html_tags": "لا يمكن أن يحتوي العنوان الثاني على وسوم HTML.",
+        "address_company_contains_html_tags": "لا يمكن أن تحتوي الشركة على وسوم HTML.",
+        "address_phone_contains_emojis": "لا يمكن أن يحتوي رقم الهاتف على رموز تعبيرية",
+        "gift_card_depleted": "بطاقة الهدية هذه لا تحتوي على رصيد متبقٍ",
+        "physical_gift_card_invalid_code": "رمز بطاقة الهدية المادية غير صالح.",
+        "address_city_blank": "ادخل مدينة",
+        "address_generic_error": "خطأ في الحقل",
+        "address_country_blank": "اختر بلدًا/منطقة",
+        "reduction_code_gift_card_code_invalid": "أدخل بطاقة هدايا صالحة",
+        "phone_blank": "أدخل رقم الهاتف",
+        "address_suggestion_did_you_mean_html": "هل تقصد %{html}؟",
+        "delivery_line_detail_changed": "قد تكون بعض تفاصيل التوصيل قد تغيرت. يرجى التحقق من طريقة الشحن والمحاولة مرة أخرى.",
+        "payment_gateway_not_in_test_mode": "هذا المتجر غير مُهيأ لاختبار الطلبات. لا يمكنه قبول الطلبات أو المدفوعات الحقيقية.",
+        "payment_gateway_incompatible_with_multi_currency": "لإتمام عملية الدفع هذه بعملتك المحلية، عليك الدفع ببطاقة الائتمان.",
+        "purchase_options_agreement_blank": "لإتمام عملية الشراء، يرجى الموافقة على شروط الشراء المؤجل أو المتكرر.",
+        "shipping_method_invalid_phone_number": "قم بتحديث رقم الهاتف في عنوان التسليم الخاص بك للاطلاع على طرق الشحن المتاحة.",
+        "must_use_available_delivery_address": "يجب اختيار عنوان التوصيل من بين عناوين التوصيل المتاحة.",
+        "address_city_contains_mathematical_symbols": "لا يمكن أن تحتوي المدينة على رموز رياضية",
+        "address_company_contains_mathematical_symbols": "لا يجوز أن تحتوي الشركة على رموز رياضية",
+        "address_zip_contains_emojis": "لا يمكن أن يحتوي الرمز البريدي على رموز تعبيرية.",
+        "credit_card_verification_value_blank": "أدخل رمز التحقق من البطاقة (CVV) أو رمز الأمان الموجود على بطاقتك",
+        "reduction_code_code_not_found": "أدخل رمز خصم صالح أو بطاقة هدية"
+      },
+      "alternative_payment_method_banner": {
+        "express_checkout": "إتمام عملية الدفع السريع",
+        "or": "أو",
+        "or_pay_with_credit_card": "أو ادفع ببطاقة الائتمان"
+      },
+      "processing": {
+        "page_title": "معالجة الطلب",
+        "title": "معالجة الطلب",
+        "action_required": "الإجراء المطلوب",
+        "redirecting_notice": "انتظر ريثما نعيد توجيهك.",
+        "wait": {
+          "short": "جارٍ معالجة طلبك."
+        },
+        "complete_your_purchase_title_error": "قم بتصحيح معلومات الدفع الخاصة بك",
+        "modal_notice": "نحن بصدد الاتصال بـ {{paymentMethod}}",
+        "redirecting_page_title": "جارٍ إعادة التوجيه...",
+        "redirecting_title": "جارٍ إعادة التوجيه...",
+        "redirecting_to_bank": "إعادة التوجيه إلى {{bank}}",
+        "complete_your_purchase_title": "أكمل عملية الشراء",
+        "remote_checkout_count": "%{الحالي} من %{الإجمالي}",
+        "your_order_has_been_received_title": "شكراً لطلبك"
+      },
+      "marketing": {
+        "disclaimer": {
+          "terms_of_service": "شروط الخدمة"
+        },
+        "sms": {
+          "disclaimer": {
+            "terms_of_service": "شروط الخدمة"
+          }
+        },
+        "accept_marketing_checkbox_label": "راسلني عبر البريد الإلكتروني لإطلاعي على الأخبار والعروض.",
+        "accept_sms_checkbox_label": "أرسل لي رسالة نصية بالأخبار والعروض"
+      },
+      "tips": {
+        "preset_label": "%{نسبة_الإكرامية}%",
+        "no_tip_label": "لا أحد",
+        "message": "شكراً لكم، نحن نقدر ذلك.",
+        "custom_label": "نصيحة مخصصة",
+        "update_tip": "نصيحة التحديث",
+        "presets_description": "اختر نسبة الإكرامية"
+      },
+      "customer_payment_methods": {
+        "page_title": "طرق الدفع",
+        "title": "طرق الدفع",
+        "update_card_button_label": "تحديث البطاقة",
+        "delete_customer_mandate": {
+          "generic_error": "حدثت مشكلة أثناء معالجة طلبك."
+        }
+      },
+      "shop_pay_external": {
+        "return_to_store_simple": "العودة إلى المتجر",
+        "errors": {
+          "problem_loading": "هناك مشكلة في تحميل صفحة الدفع",
+          "try_again_later": "تحقق من اتصالك بالإنترنت أو أغلق هذه النافذة وحاول مرة أخرى بعد لحظات."
+        },
+        "return_to_store": "العودة إلى {{shopName}}"
+      },
+      "remote_merchandise_only": {
+        "detail_item_label": {
+          "one": "{{count}} عنصرًا"
+        },
+        "title": "أكمل عملية الشراء"
+      },
+      "merchandise_unavailable_in_buyer_location": {
+        "indeterminate_location_fallback": "موقعك",
+        "missing_country_fallback": "بلدك",
+        "remove_items_action": {
+          "one": "إزالة العنصر غير المتاح"
+        },
+        "banner_title": {
+          "all_products_one": "المنتج الموجود في سلة التسوق الخاصة بك غير متوفر للتوصيل إلى %{location_name}.",
+          "all_products_other": "المنتجات الموجودة في سلة التسوق الخاصة بك غير متاحة للتوصيل إلى %{location_name}."
+        }
+      },
+      "notifications": {
+        "title": "إشعارات"
+      },
+      "change_currency": {
+        "payment_total_label": "إجمالي الدفع",
+        "credit_card_will_be_charged_html": "سيتم خصم مبلغ %{amount} من بطاقتك الائتمانية"
+      },
+      "localized_fields": {
+        "additional_information": {
+          "tax_credential_cl": "شبق",
+          "shipping_credential_cl": "شبق",
+          "tax_credential_co": "بطاقة الهوية/رقم ضريبة القيمة المضافة",
+          "shipping_credential_co": "بطاقة الهوية/رقم ضريبة القيمة المضافة",
+          "tax_credential_type_co": "نوع بطاقة الهوية",
+          "shipping_credential_type_co": "نوع بطاقة الهوية",
+          "tax_credential_use_mx": "استخدام CFDI",
+          "tax_credential_my": "رقم التعريف الضريبي/رقم التسجيل",
+          "shipping_credential_my": "رقم التعريف الضريبي/رقم التسجيل",
+          "title": "معلومات إضافية",
+          "shipping_credential_kr": "رمز التعريف الشخصي",
+          "shipping_credential_tw": "رقم الهوية الوطنية / ضريبة القيمة المضافة"
+        }
+      },
+      "payment_challenge_modal": {
+        "timer_message": "لديك {{timeLeft}} للدفع",
+        "copy_text": "انسخ رمز {{paymentMethod}}"
+      },
+      "failed_payment": {
+        "page_title": "تعذر إتمام عملية الدفع",
+        "title": "تعذر إتمام عملية الدفع",
+        "payment_not_processed_title": "لم يتم إتمام عملية الدفع",
+        "payment_not_processed_text": "لم يتم خصم أي مبلغ من حسابك. ارجع إلى سلة التسوق لإتمام عملية الشراء."
+      },
+      "contextual_availability": {
+        "unavailable_label": "غير متاح"
+      },
+      "deliverability": {
+        "not_deliverable": {
+          "label": "لا يوجد توصيل",
+          "title": {
+            "other": "لا تتوفر خدمة التوصيل لـ %{count} منتجًا"
+          }
+        }
+      },
+      "b2b_errors": {
+        "log_out_link_text": "تسجيل الخروج",
+        "lost_permissions_title": "لا توجد أذونات للموقع"
+      },
+      "redeemable_errors": {
+        "gift_card": {
+          "insufficient_funds": "بطاقة الهدية هذه لا تحتوي على رصيد متبقٍ",
+          "invalid": "أدخل بطاقة هدايا صالحة"
+        }
+      },
+      "mor_policies": {
+        "privacy_policy": "سياسة خصوصية التاجر المسجل",
+        "terms_and_conditions": "شروط وأحكام التاجر المسجل"
+      },
+      "order_errors": {
+        "inventory_reservation_failure": "بعض المنتجات لم تعد متوفرة.",
+        "creation_failure": "حدثت مشكلة أثناء إنشاء طلبك. حاول مرة أخرى، أو تواصل معنا لمزيد من التفاصيل."
+      },
+      "captcha": {
+        "title": "أكمل اختبار التحقق (CAPTCHA) للمتابعة",
+        "errors": {
+          "not_solved": "أكمل اختبار التحقق (CAPTCHA) للمتابعة"
+        }
+      },
+      "review_address_modal": {
+        "use_saved_address": "استخدم عنوانًا مختلفًا"
+      },
+      "online_store_chat": {
+        "title": "هل لديك أسئلة؟ تواصل معنا عبر الدردشة"
+      },
+      "payment_collection": {
+        "paid": "تم إرسال هذه الدفعة بالفعل. تفضل بزيارة صفحة الطلب للاطلاع على التفاصيل."
+      },
+      "store_credit_errors": {
+        "generic_error": "حدثت مشكلة في رصيدك في المتجر. حاول مرة أخرى أو أعد تحميل الصفحة."
+      },
+      "merchant_instruction_errors": {
+        "empty_stable_id": "تحتوي تعليمات البضائع %{position} %{name} على معرف ثابت فارغ."
+      },
+      "change_country": {
+        "cart_and_currency_updated_based_on_country": "تم تحديث سلة التسوق والعملة بناءً على بلد الشحن الخاص بك."
+      }
+    },
+    "pagination": {
+      "previous": "سابق",
+      "next": "التالي"
+    },
+    "links": {
+      "powered_by_shopify": "مدعوم من Shopify",
+      "learn_more": "يتعلم أكثر"
+    },
+    "feed": {
+      "more": "أكثر"
+    },
+    "attributes": {
+      "email": "بريد إلكتروني",
+      "password": "كلمة المرور",
+      "password_confirmation": "تأكيد كلمة المرور",
+      "first_name": "الاسم الأول",
+      "last_name": "اسم العائلة",
+      "body": "جسم",
+      "signature": "عنوان"
+    },
+    "addresses": {
+      "zip_code": "الرمز البريدي",
+      "postal_code": "رمز بريدي",
+      "postcode": "شفرة البريد",
+      "pincode": "الرمز البريدي",
+      "region": "منطقة",
+      "prefecture": "المحافظة",
+      "province": "مقاطعة",
+      "state": "ولاية",
+      "state_and_territory": "الولاية/الإقليم",
+      "county": "مقاطعة",
+      "emirate": "إمارة",
+      "governorate": "محافظة",
+      "confirm": "هل أنت متأكد من رغبتك في حذف هذا العنوان؟"
+    },
+    "collections": {
+      "sorting": {
+        "manual": "مميز",
+        "best_selling": "الأكثر مبيعاً",
+        "az": "أبجديًا، AZ",
+        "za": "أبجديًا، ZA",
+        "price_ascending": "السعر، من الأقل إلى الأعلى",
+        "price_descending": "السعر، من الأعلى إلى الأدنى",
+        "date_ascending": "التاريخ، من الأقدم إلى الأحدث",
+        "date_descending": "التاريخ، من الأحدث إلى الأقدم"
+      }
+    },
+    "errors": {
+      "blank": "لا يمكن أن يكون فارغًا",
+      "blocked_address": "هذا الموقع غير مدعوم",
+      "credit_card_session_expired": "انتهت صلاحية تفويض بطاقة الائتمان، يرجى إدخال معلومات الدفع مرة أخرى. لم يتم خصم أي مبلغ من بطاقتك.",
+      "empty": "لا يمكن أن يكون فارغًا",
+      "invalid_email": "يجب أن يكون عنوان بريد إلكتروني صالحًا",
+      "discount_disabled": "تم تعطيل هذا الخصم",
+      "discount_expired": "لم يعد هذا الخصم ساريًا.",
+      "discount_limit_reached": "وصل هذا الخصم إلى الحد الأقصى للاستخدام",
+      "discount_not_found": "تعذر العثور على خصم صالح يطابق الرمز المدخل",
+      "customer_already_used_once_per_customer_discount_notice": "وصل هذا الخصم إلى الحد الأقصى للاستخدام",
+      "gift_card_already_applied": "تم تطبيق الرمز بالفعل على عملية الدفع الخاصة بك",
+      "gift_card_code_invalid": "الرمز غير صالح",
+      "gift_card_currency_mismatch": "بطاقة هديتك بعملة %{gift_card_currency}. تواصل معنا لإعادة إصدارها بعملة %{checkout_currency}.",
+      "gift_card_depleted": "لا توجد أموال متبقية في بطاقة الهدية هذه",
+      "gift_card_disabled": "بطاقة الهدايا معطلة",
+      "gift_card_expired": "انتهت صلاحية بطاقة الهدية",
+      "invalid": "غير صالح",
+      "shop_404": {
+        "owner_ctas": {
+          "admin_link_text": "مسؤل",
+          "fix_domain_link_text": "إعدادات نطاقك"
+        },
+        "ctas": {
+          "store_owner": {
+            "shopify_support_link_text": "دعم Shopify"
+          },
+          "open_a_store": {
+            "link_text": "سجل الآن",
+            "caption": "ابدأ تجربة مجانية لمدة 3 أيام، ثم استمر مقابل دولار واحد شهريًا للأشهر الثلاثة التالية."
+          },
+          "editions": {
+            "link_text": "استكشف أحدث الإصدارات"
+          }
+        },
+        "links": {
+          "explore_other_stores": "استكشف متاجر أخرى"
+        },
+        "title": "أنشئ موقعًا للتجارة الإلكترونية وابدأ البيع عبر الإنترنت! برنامج التجارة الإلكترونية من Shopify"
+      },
+      "contains_spaces": "يبدأ أو ينتهي بمسافات.",
+      "invalid_for_country": "غير صالح لـ %{country}",
+      "password_mismatch": "يجب أن تتطابق كلمة المرور المقدمة",
+      "invalid_state_in_country": "ليست ولاية صالحة في %{country}",
+      "full_name_required": "أدخل الاسم الأول واسم العائلة",
+      "invalid_for_card_type": "غير صالح",
+      "expired": "انتهت صلاحيتها",
+      "taken": "لقد اتخذت بالفعل",
+      "invalid_type": "عذراً، لا نقبل هذا النوع من البطاقات"
+    },
+    "notices": {
+      "cart": {
+        "not_found": "لم يتم العثور على سلة التسوق",
+        "generic_error": "خطأ في سلة التسوق",
+        "less_than_minimum": "يحتوي هذا العنصر على حد أدنى قدره %{min}.",
+        "more_than_maximum": "يبلغ الحد الأقصى لهذا العنصر %{max}.",
+        "invalid_input": "المعامل %{parameter} غير صالح.",
+        "link_expired": "انتهت صلاحية الرابط",
+        "link_no_longer_exists": "الرابط لم يعد موجوداً.",
+        "too_many_items_in_cart": "لا يمكنك إضافة المزيد من %{name} إلى سلة التسوق.",
+        "product_sold_out": "المنتج '%{name}' قد نفد بالفعل.",
+        "digital_product_not_available_for_company_locations": "لا يمكن إضافة هذا المنتج إلى طلب B2B",
+        "merchandise_not_applicable": "لا يمكن شراء المنتج بهذه المواصفات."
+      },
+      "order": {
+        "transaction_status": {
+          "error": "خطأ"
+        },
+        "cancel_reason": {
+          "other": "آخر",
+          "customer": "قام العميل بتغيير/إلغاء الطلب",
+          "staff": "خطأ من الموظفين"
+        },
+        "financial_status": {
+          "unpaid": "بدون أجر",
+          "voided": "باطل",
+          "paid": "مدفوع",
+          "authorized": "مُصرَّح به",
+          "refunded": "تم استرداد المبلغ"
+        },
+        "fulfillment_status": {
+          "fulfilled": "تم الإنجاز",
+          "restocked": "تم إعادة التخزين",
+          "complete": "مكتمل",
+          "unfulfilled": "غير مُحقق"
+        },
+        "not_available": "هذا الطلب غير متوفر",
+        "cash_on_delivery": "الدفع عند الاستلام (COD)"
+      },
+      "customer": {
+        "subscribe_error": "خطأ في الاشتراك",
+        "invalid_credentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+        "no_account_found": "لم يتم العثور على حساب مرتبط بهذا البريد الإلكتروني.",
+        "password_reset_error": "خطأ في إعادة تعيين كلمة المرور"
+      },
+      "address": {
+        "created": "تم إنشاء العنوان بنجاح",
+        "deleted": "تم حذف العنوان بنجاح",
+        "error_updating": "حدث خطأ أثناء تحديث العنوان",
+        "error_creating": "حدث خطأ أثناء إنشاء العنوان.",
+        "error_deleting": "حدث خطأ أثناء حذف العنوان."
+      },
+      "line_item": {
+        "item_status": {
+          "decrement_item": "تمت إزالة %{delta} من %{total}",
+          "decrement_return_line_item": "تمت إزالة %{delta} من الإرجاع"
+        }
+      }
+    },
+    "email_marketing": {
+      "sms_unsubscribe_confirm": {
+        "message": "هل أنت متأكد من رغبتك في إلغاء الاشتراك في التسويق عبر الرسائل النصية القصيرة؟",
+        "button": "إلغاء الاشتراك"
+      },
+      "subscribed": {
+        "disclaimer": "يمكنك إلغاء الاشتراك في أي وقت.",
+        "unsubscribe": "إلغاء الاشتراك"
+      },
+      "open_tracking": {
+        "opt_in": {
+          "preview_bar": "أنت الآن تستعرض ما سيراه العملاء عندما يختارون الاشتراك في تتبع فتح البريد الإلكتروني."
+        },
+        "opt_out": {
+          "preview_bar": "أنت الآن تستعرض ما سيراه العملاء عندما يختارون عدم تتبع فتح البريد الإلكتروني."
+        },
+        "track": {
+          "visibility": "سنرى فقط ما إذا كنت قد فتحت البريد الإلكتروني، كجزء من معدل فتح البريد الإلكتروني الإجمالي.",
+          "status_html": "<b>يتم الإبلاغ عن تتبع فتح البريد الإلكتروني.</b>"
+        },
+        "no_longer_track": {
+          "status_html": "<b>لم نعد نتتبع عمليات فتح البريد الإلكتروني.</b>"
+        },
+        "updated_policy": {
+          "status_html": "<b>يتم الإبلاغ عن تتبع فتح البريد الإلكتروني.</b>"
+        }
+      },
+      "unsubscribed": {
+        "confirmation": "لقد ألغيت اشتراكك من قائمتنا البريدية."
+      }
+    },
+    "page_titles": {
+      "search": "يبحث",
+      "reset_account": "إعادة تعيين الحساب",
+      "order": "رقم الطلب %{الاسم}",
+      "not_found": "404 غير موجود",
+      "products": "منتجات",
+      "addresses": "العناوين",
+      "challenge": "تحدي",
+      "checkpoint": "نقطة تفتيش",
+      "collections": "المجموعات"
+    },
+    "challenge": {
+      "submit_button_text": "يُقدِّم"
+    },
+    "checkpoint": {
+      "submit_button_text": "يُقدِّم"
+    },
+    "filters": {
+      "boolean": {
+        "true_label": "نعم",
+        "false_label": "لا"
+      },
+      "availability": {
+        "value": {
+          "in_stock": "في الأوراق المالية"
+        }
+      }
+    },
+    "search": {
+      "sorting": {
+        "relevance": "الأهمية"
+      }
+    },
+    "store_availability": {
+      "pick_up_time": {
+        "one_hour": "جاهز عادةً خلال ساعة واحدة",
+        "immediately": "جاهز للاستلام الآن"
+      }
+    }
+  },
+  "customer_accounts": {
+    "orders": {
+      "group_title_label_with_parent": "لـ: {{groupTitle}}",
+      "list_layout_accessibility_label": "خيارات التخطيط",
+      "list_title": "طلبات",
+      "list_title_with_pending_orders": "طلبات:",
+      "list_title_confirmed_orders_accessibility_label": "الطلبات: مؤكدة",
+      "list_title_pending_orders_accessibility_label": "الطلبات: قيد الانتظار",
+      "switch_order_type_pending_orders_accessibility_label": "تغيير نوع الطلب، يتم عرض الطلبات المعلقة حاليًا",
+      "switch_order_type_confirmed_orders_accessibility_label": "تغيير نوع الطلب، يتم عرض الطلبات المؤكدة حاليًا",
+      "order_list": {
+        "column_headers": {
+          "order": "طلب",
+          "total": "المجموع",
+          "actions_accessibility_label": "الإجراءات",
+          "products_accessibility_label": "منتجات"
+        },
+        "view_order": "عرض الطلب",
+        "view_order_accessibility_label": "عرض الطلب {{orderName}}",
+        "filter": {
+          "apply": "يتقدم",
+          "date": {
+            "today": "اليوم",
+            "custom": "مخصص",
+            "end_date": "تاريخ الانتهاء",
+            "start_date": "تاريخ البدء",
+            "title": "تاريخ الطلب",
+            "last_7_days": "آخر 7 أيام"
+          },
+          "clear_section": "قسم واضح",
+          "clear_all": "مسح الكل"
+        },
+        "filter_title": "فلتر",
+        "items": {
+          "other": "{{count}} عنصرًا"
+        },
+        "pagination": {
+          "previous_accessibility_label": "الطلبات السابقة",
+          "next": "التالي",
+          "previous": "السابق",
+          "load_more": "تحميل المزيد",
+          "next_accessibility_label": "الطلبات التالية"
+        },
+        "payment_status": {
+          "gallery_view": {
+            "overdue": "الدفع متأخر",
+            "due_without_date": "الدفعة المستحقة",
+            "due": "تاريخ استحقاق الدفع {{date}}"
+          },
+          "list_view": {
+            "paid": "مدفوع",
+            "due_without_date": "حق",
+            "due_today": "مستحق اليوم",
+            "payment_not_due": "لم يحن موعد استحقاقها بعد"
+          }
+        },
+        "empty_state_title": "لم يتم تقديم أي طلبات حتى الآن",
+        "estimated_shortform": "تاريخ التأسيس: {{date}}",
+        "location_filter_picker": {
+          "all_location": "جميع المواقع",
+          "switch_view": "تبديل العرض"
+        },
+        "carousel": {
+          "next": "التالي",
+          "previous": "سابق"
+        },
+        "sort_title": "نوع",
+        "orders_title": "مؤكد",
+        "one_images_accessibility_label": "يشمل الطلب {{lineItemName1}}",
+        "order_status_message": {
+          "list_view": {
+            "view_order_for_details": "اطلع على الطلب لمزيد من التفاصيل",
+            "last_updated": "آخر تحديث {{date}}"
+          },
+          "table_view": {
+            "estimated_delivery": "تاريخ التسليم المتوقع {{date}}"
+          }
+        },
+        "three_images_accessibility_label": "يشمل الطلب {{lineItemName1}} و {{lineItemName2}} و {{lineItemName3}}",
+        "plus_more_products": "+ {{numberOfAdditionalProducts}} منتجًا",
+        "sort_hide_options_accessibility_label": "إخفاء خيارات الفرز للطلبات المؤكدة.",
+        "sort_show_options_accessibility_label": "عرض خيارات الفرز للطلبات المؤكدة."
+      },
+      "manage": "يدير",
+      "order_status": {
+        "tracking_number": {
+          "one": "عدد تتبع"
+        },
+        "resume_tracking": "متابعة استئناف العمل",
+        "delivery_promise_v2": {
+          "promise_line": {
+            "track_with_shop_button_label": "تتبع مع المتجر",
+            "claim_shop_cash_button_label": "استلام النقود من المتجر",
+            "external_promise_brand_label": "التوصيل بواسطة",
+            "shop_promise_brand_label": "التوصيل مضمون من قبل",
+            "download_shop_app_button_label": "قم بتنزيل تطبيق المتجر لتتبع المنتجات"
+          },
+          "details_modal": {
+            "claim_shop_cash_button_label": "استلام النقود من المتجر",
+            "learn_more_button_label": "يتعلم أكثر",
+            "scan_to_claim_shop_cash_label": "امسح ضوئيًا للحصول على {{amount}} رصيدًا نقديًا",
+            "active_delivery_guarantee_label": "التسليم بحلول {{date}}",
+            "view_balance_in_shop_button_label": "عرض الرصيد في المتجر",
+            "delivered_after_description": "نظراً لتأخر وصول طلبك، يحق لك المطالبة {{amount}} نقداً من المتجر.",
+            "eligible_to_claim_shop_cash_description": "نظراً لتأخر وصول طلبك، يحق لك المطالبة {{amount}} نقداً من المتجر."
+          }
+        },
+        "delivery_promise": {
+          "claim_shop_cash_cta": {
+            "download_shop_app_label": "متجر التنزيلات",
+            "has_shop_app_label": "استلم رصيدك النقدي من المتجر"
+          },
+          "details_modal": {
+            "delivery_guaranteed_by_label": "التوصيل مضمون بحلول {{date}}",
+            "delivery_by_label": "التسليم بحلول {{date}}"
+          }
+        },
+        "picked_up_label": "التقطت",
+        "canceled_label": "تم الإلغاء",
+        "confirmed_label": "مؤكد",
+        "complete_label": "مكتمل",
+        "delivered_label": "تم التوصيل",
+        "gift_card_label": {
+          "one": "بطاقة هدايا",
+          "other": "بطاقات الهدايا"
+        },
+        "in_review_label": "مراجعة",
+        "submitted_label": "مُقَدَّم",
+        "canceled_title": "تم إلغاء طلبك",
+        "company_tracking_number": "رقم تتبع {{company}} :",
+        "delivered_description_gift_card": {
+          "one": "تم إرسال بطاقة الهدية عبر البريد الإلكتروني."
+        },
+        "delivered_description_gift_card_text": {
+          "one": "تم إرسال بطاقة الهدية عبر رسالة نصية."
+        },
+        "in_review_title": "يتم مراجعة طلبك",
+        "on_its_way_label": "في طريقها",
+        "submitted_description": "راجع تفاصيل الطلب والدفع.",
+        "preparing_for_shipping_label": "الاستعداد للشحن",
+        "confirmed_title": "تم تأكيد طلبك",
+        "multiple_statuses_label": "حالات طلب متعددة",
+        "view_order_for_details": "اطلع على الطلب لمزيد من التفاصيل",
+        "attempted_to_deliver_label": "محاولة التسليم",
+        "expected_by": "متوقع بحلول {{date}}",
+        "last_updated": "آخر تحديث {{date}}",
+        "amazon_buy_with_prime": {
+          "order_tracking_link": {
+            "new_window_disclaimer": "(يفتح في نافذة جديدة)"
+          }
+        },
+        "gift_resend_failure": {
+          "one": "حدثت مشكلة أثناء إعادة إرسال بطاقة الهدية. حاول مرة أخرى أو تواصل معنا.",
+          "other": "حدثت مشكلة في إعادة إرسال بطاقات الهدايا الخاصة بك. حاول مرة أخرى أو اتصل بنا."
+        },
+        "ready_for_pickup_location": "طلبك جاهز للاستلام من الموقع",
+        "confirmed_gift_card_additional_description_text": {
+          "one": "سيتم إرسال بطاقة الهدية في رسالة نصية منفصلة."
+        }
+      },
+      "buy_again": "سأشتري مرة أخرى",
+      "buy_again_accessibility_label": "أعد الشراء للطلب {{orderId}}"
+    },
+    "order_details": {
+      "shipment_timeline": {
+        "expand_events_label": "عرض التفاصيل",
+        "expand_events_accessibility_label": "عرض تفاصيل شحن الطلب",
+        "hide_events_label": "إخفاء التفاصيل",
+        "hide_events_accessibility_label": "إخفاء تفاصيل شحن الطلب"
+      },
+      "addresses_section_title": "إصدار الفواتير والشحن",
+      "order_details": "تفاصيل الطلب",
+      "order_details_skeleton_accessibility_label": "سجّل الدخول لعرض جميع تفاصيل الطلب.",
+      "billing_address": "عنوان الفواتير",
+      "card_ending_with": "ينتهي بـ {{lastDigits}}",
+      "contact": "اتصال",
+      "contact_information": "معلومات الاتصال",
+      "company": "شركة",
+      "company_and_location": "الشركة والموقع",
+      "fully_refunded_label": "تم استرداد المبلغ",
+      "group_title_label": "جزء من: {{groupTitle}}",
+      "group_title_label_with_parent": "لـ: {{groupTitle}}",
+      "view_controls": {
+        "gallery": "معرض",
+        "list": "قائمة"
+      },
+      "grouped_view_components": {
+        "expand_line_items": "عرض {{count}} عنصرًا",
+        "collapse_line_items": "إخفاء {{count}} عنصرًا",
+        "line_item_summary_list_accessibility_label": "العناصر الموجودة في حزمة {{productTitle}}"
+      },
+      "discount": "تخفيض",
+      "hide_items": "إخفاء العناصر",
+      "loading": "تفاصيل طلب التحميل",
+      "loading_finished_accessibility_message": "تم تحميل تفاصيل الطلب",
+      "location": "موقع",
+      "image_gallery": {
+        "next": "عرض العناصر التالية",
+        "previous": "عرض العناصر السابقة",
+        "load_more_items": {
+          "one": "تحميل {{count}} عنصرًا إضافيًا",
+          "other": "تحميل {{count}} عنصرًا إضافيًا"
+        }
+      },
+      "mobile_summary_toggle_button": {
+        "open": "عرض ملخص الطلب",
+        "closed": "إخفاء ملخص الطلب"
+      },
+      "no_data": "لا أحد",
+      "no_data_provided_accessibility_label": "{{fieldName}} فارغ",
+      "not_applicable": "غير متوفر",
+      "paid_amount": "مدفوع",
+      "partially_refunded_label": "تم استرداد جزء من المبلغ",
+      "payment": {
+        "status_in_review": "يُستحق الدفع بعد المراجعة",
+        "status_unpaid": "تاريخ استحقاق الدفع: {{date}}",
+        "title": "قسط",
+        "payment_type": {
+          "gift_card": "بطاقة هدايا",
+          "store_credit": "رصيد المتجر",
+          "money_order": "حوالة بريدية",
+          "cash_on_delivery": "الدفع عند الاستلام (COD)",
+          "bank_deposit": "إيداع بنكي",
+          "manual": "يدوي"
+        },
+        "card_payment_details": "ينتهي بـ {{lastDigits}} - {{formattedTransactionAmount}}",
+        "gift_card_payment_details": "ينتهي بـ {{lastDigits}} - {{formattedTransactionAmount}}",
+        "store_credit_payment_details": "رصيد المتجر - {{formattedTransactionAmount}}",
+        "shop_pay_installments": {
+          "paid_in_installments": "تم الدفع بالتقسيط عبر خدمة الدفع الإلكتروني",
+          "view_schedule": "عرض الجدول الزمني"
+        },
+        "manual_payment_methods": {
+          "money_order": "حوالة بريدية - {{formattedTransactionAmount}}",
+          "cash_on_delivery": "الدفع عند الاستلام (COD) - {{formattedTransactionAmount}}",
+          "bank_deposit": "إيداع بنكي - {{formattedTransactionAmount}}",
+          "manual": "يدوي - {{formattedTransactionAmount}}"
+        },
+        "transactions": {
+          "show_all": "عرض الكل",
+          "show_less": "عرض أقل",
+          "details": "تفاصيل",
+          "payment_details": "تفاصيل الدفع"
+        },
+        "emv_details": {
+          "auth": "المصادقة:",
+          "aid": "يساعد:",
+          "source": "مصدر:"
+        }
+      },
+      "paid_with_shop_pay_installments_card": {
+        "paid_with_shop_pay_installments": "تم الدفع عن طريق أقساط Shop Pay",
+        "description": "تابع جدول دفعاتك بدقة من خلال التذكيرات الموجودة في تطبيق المتجر.",
+        "payment_reminders_button": "احصل على تذكيرات بالدفع",
+        "desktop_qr_code_content": {
+          "title": "امسح ضوئيًا للتذكيرات",
+          "description": "احصل على تذكيرات بأقساطك مع تطبيق Shop."
+        }
+      },
+      "refunded_amount": "تم استرداد المبلغ",
+      "request_return_failed": "حدثت مشكلة أثناء معالجة طلبك. يرجى المحاولة مرة أخرى.",
+      "login_card": {
+        "resend_link_and_login": "لعرض تفاصيل طلبك، قم بتسجيل الدخول أو أرسل رابطًا جديدًا إلى البريد الإلكتروني أو رقم الهاتف المستخدم عند إتمام عملية الشراء.",
+        "resend_link_only": "للاطلاع على تفاصيل طلبك، أرسل رابطًا جديدًا إلى البريد الإلكتروني أو رقم الهاتف المستخدم عند إتمام عملية الشراء.",
+        "log_in": "تسجيل الدخول",
+        "resend_link": "أرسل رابطًا جديدًا",
+        "link_expired": "انتهت صلاحية الرابط"
+      },
+      "remaining_amount": "متبقي",
+      "marketing_section_title": "أخبار وعروض",
+      "marketing_description": "ستتلقى رسائل تسويقية عبر البريد الإلكتروني. يمكنك إلغاء الاشتراك في أي وقت.",
+      "marketing_checkbox_label": "راسلني عبر البريد الإلكتروني لإطلاعي على الأخبار والعروض.",
+      "marketing_checkmark_label": "أنت مشترك في خدمة تلقي الأخبار والعروض عبر البريد الإلكتروني",
+      "returns": {
+        "expand_events_label": "عرض التفاصيل",
+        "hide_events_label": "إخفاء التفاصيل",
+        "ineligible_return_message": "لا يمكن إرجاع أي من المنتجات في هذا الطلب.",
+        "ineligible_return_message_when_returned": "لا يمكن إرجاع أي منتجات إضافية في هذا الطلب.",
+        "print_shipping_label": "اطبع ملصق الشحن",
+        "return_and_refund_modal_header": "سياسة الاسترداد",
+        "tracking_number": "عدد تتبع:",
+        "exchange_header": "تبادل الأشياء",
+        "exchange_subheader": "ستتم إضافة المنتجات البديلة إلى الطلب بمجرد اكتمال عملية الإرجاع."
+      },
+      "shipping": {
+        "address": "عنوان الشحن",
+        "address_map_marker": "عنوان الشحن",
+        "method": "طريقة الشحن",
+        "summary": "شحن",
+        "free": "حر",
+        "free_shipping_discount": "ًالشحن مجانا",
+        "one_time": "شحن لمرة واحدة",
+        "subscription": "شحن الاشتراكات"
+      },
+      "pickup": {
+        "pickup": "يلتقط",
+        "pickup_location": "موقع الاستلام",
+        "pickup_point": "نقطة الاستلام"
+      },
+      "show_items": "عرض",
+      "show_order_summary": "عرض ملخص الطلب",
+      "hide_order_summary": "إخفاء ملخص الطلب",
+      "subtitle": "تم التأكيد {{date}}",
+      "subtotal": "المجموع الفرعي",
+      "summary_list_title_accessibility_label": "طلب المنتجات",
+      "summary_title": "ملخص الطلب",
+      "summary_totals_title_accessibility_label": "إجمالي الطلبات",
+      "shop_order_tracking": {
+        "download_shop_to_track": "قم بتنزيل تطبيق المتجر لتتبع الشحنة",
+        "track_order_with_shop": "تتبع طلبك مع المتجر",
+        "title_header": "امسح ضوئيًا باستخدام هاتفك",
+        "real_time_delivery_updates": "سيرسل لك المتجر تحديثات فورية عن عملية التسليم بمجرد شحن طلبك."
+      },
+      "edit_summary": {
+        "added": "تمت الإضافة",
+        "added_with_quantity": "تمت إضافة {{quantity}}",
+        "removed": "تمت إزالته",
+        "removed_with_quantity": "تمت إزالة {{quantity}}",
+        "updated_at": "تم تحديث طلبك بتاريخ {{date}}",
+        "returned": "عاد",
+        "returned_with_quantities": "تم إرجاع {{delta}} من {{total}}",
+        "removed_with_quantities": "تمت إزالة {{delta}} من {{total}}",
+        "return_line_item_removed": "تمت إزالته من قائمة الإرجاع",
+        "return_line_item_removed_with_quantities": "تمت إزالة {{delta}} من الإرجاع"
+      },
+      "shop_pay": {
+        "order_completed_with": "تم إتمام الطلب بنجاح.",
+        "learn_more": "يتعلم أكثر"
+      },
+      "taxes": "الضرائب",
+      "taxes_included": "يشمل ذلك {{amount}} في الضرائب",
+      "duties_and_taxes_included": "يشمل السعر الإجمالي الرسوم والضرائب. لا توجد رسوم إضافية على التوصيل.",
+      "duties": "الواجبات",
+      "ok_duties_tooltip": "يتم شحن هذا الطلب من دولة أخرى، لذلك تمت إضافة الرسوم الجمركية إلى إجمالي طلبك.",
+      "error_duties_tooltip": "يتم شحن هذا الطلب من دولة أخرى، لذا قد يتم فرض رسوم وضرائب عند التسليم.",
+      "zero_duties_tooltip": "يتم شحن هذا الطلب من دولة أخرى. لا تُفرض رسوم جمركية على الطلبات التي تبلغ قيمتها هذا الحد.",
+      "tip": "نصيحة",
+      "title": "اطلب {{name}}",
+      "total": "المجموع",
+      "unit_price": "{{price}} /للوحدة",
+      "pagination": {
+        "load_more": "تحميل المزيد",
+        "load_more_accessibility_label": "تحميل المزيد من العناصر",
+        "loading_accessibility_label": "تحميل العناصر"
+      },
+      "login_to_view_all_order_details": "سجّل الدخول لعرض جميع تفاصيل الطلب.",
+      "log_in": "تسجيل الدخول",
+      "logged_in_account_no_permission_to_order": "أنت مسجل دخولك باسم {{email}} . لا يملك هذا الحساب صلاحية إدارة هذا الطلب.",
+      "log_in_to_a_different_account": "قم بتسجيل الدخول إلى حساب آخر",
+      "fees": {
+        "restocking_fee": "رسوم إعادة التخزين",
+        "return_shipping_fee": "شحن الإرجاع"
+      },
+      "vat_invoices": {
+        "title": "فواتير ضريبة القيمة المضافة"
+      },
+      "link_sent": "تم إرسال الرابط",
+      "cash_rounding": "تقريب النقود",
+      "adjusted_payment": "الدفعة المعدلة",
+      "adjusted_total": "المجموع المعدل",
+      "due_on_date": "تاريخ الاستحقاق {{date}}",
+      "due_on_fulfillment": "مستحق الدفع عند الإنجاز",
+      "due_on_receipt": "مستحق الدفع عند الاستلام",
+      "payment_confirmation": {
+        "payment_received": "شكراً لك! تم استلام دفعتك {{amount}} .",
+        "full_payment_received": "شكراً لك! تم استلام دفعتك {{amount}} ، وقد تم سداد هذا الطلب بالكامل.",
+        "payment_authorized": "شكراً لك! سيتم تحديث الرصيد عند استلام الدفعة.",
+        "dismiss_label": "تجاهل تأكيد الدفع"
+      }
+    },
+    "callback": {
+      "try_again": "حاول ثانية"
+    },
+    "date": {
+      "humanize": {
+        "lessThanOneHourAgo": {
+          "one": "{{count}} دقيقة مضت",
+          "other": "{{count}} دقيقة مضت"
+        },
+        "lessThanOneMinuteAgo": "الآن",
+        "yesterday": "أمس في الساعة {{time}}",
+        "today": "اليوم في {{time}}",
+        "tomorrow": "غدًا في {{time}}"
+      }
+    },
+    "enable_javascript": "لعرض حسابك، قم بتمكين جافا سكريبت في إعدادات متصفحك أو قم بتسجيل الدخول باستخدام متصفح آخر.",
+    "navigation_and_structure": {
+      "account_menu": {
+        "hide_accessibility_label": "إخفاء قائمة الحساب",
+        "label": "حساب",
+        "show_accessibility_label": "عرض قائمة الحساب",
+        "nav_accessibility_label": "التنقل في الحساب",
+        "open_menu_accessibility_label": "تصفح الحساب المفتوح",
+        "close_menu_accessibility_label": "إغلاق التنقل في الحساب",
+        "loading_message": "جارٍ تحميل التنقل في الحساب"
+      },
+      "action_menu_accessibility_label": "المزيد من الإجراءات",
+      "close_menu_accessibility_label": "إغلاق قائمة التنقل الرئيسية",
+      "contact_email_subject": "الاتصال من متجر {{shopName}} عبر الإنترنت",
+      "contact_link": "معلومات الاتصال",
+      "delete_confirmation": {
+        "cancel": "يلغي",
+        "delete": "يمسح"
+      },
+      "dismiss_toast": "رفض",
+      "document_title": "{{sectionName}} - {{shopName}} - الحساب",
+      "go_to_store_link": "اذهب إلى المتجر",
+      "loading_message": "تحميل",
+      "loading_policy_content_accessibility_label": "تحميل محتوى السياسة",
+      "log_out_link": "تسجيل الخروج",
+      "logout_overlay_label": "تسجيل الخروج...",
+      "nav_label_accessibility_label": "التنقل الرئيسي",
+      "navigation_accessibility_message": "لقد انتقلت إلى {{sectionName}}",
+      "open_menu_accessibility_label": "افتح قائمة التنقل الرئيسية",
+      "orders_link_label": "طلبات",
+      "shop_logo_accessibility_label": "شعار {{shopName}}",
+      "subscriptions_link_label": "الاشتراكات",
+      "settings_link": "إعدادات",
+      "country_switcher_toast_message": "تم تغيير البلد إلى {{countryName}}",
+      "switch_country": "تغيير البلد",
+      "no_countries_found": "لم يتم العثور على أي دول",
+      "location_switcher_toast_message": "تم تغيير الموقع إلى {{locationName}}",
+      "switch_location": "موقع التبديل",
+      "no_locations_found": "لم يتم العثور على مواقع",
+      "try_new_search": "جرب بحثًا جديدًا",
+      "view_details": "عرض التفاصيل",
+      "company_location": "موقع الشركة",
+      "search": "يبحث",
+      "skip_to_content": "انتقل إلى المحتوى"
+    },
+    "announcement_bar": {
+      "expand_label": "توسيع شريط الإعلانات",
+      "collapse_label": "شريط إعلانات الانهيار",
+      "close_label": "إغلاق شريط الإعلانات"
+    },
+    "account_information": {
+      "loading_accessibility_message": "جارٍ تحميل معلومات الحساب",
+      "loading_finished_accessibility_message": "تم تحميل معلومات الحساب",
+      "profile_card": {
+        "cancel": "يلغي",
+        "cancel_accessibility_label": "إلغاء تعديل الملف الشخصي",
+        "edit": "يحرر",
+        "edit_accessibility_label": "تعديل الملف الشخصي",
+        "email_help_text": "لا يمكن تعديل البريد الإلكتروني",
+        "editable_email_help_text": "يُستخدم هذا البريد الإلكتروني لتسجيل الدخول وتحديثات الطلبات.",
+        "first_name": "الاسم الأول",
+        "last_name": "اسم العائلة",
+        "email": "بريد إلكتروني",
+        "no_name_provided_accessibility_label": "لم يتم إضافة أي اسم",
+        "phone_number_help_text": "لا يمكن تعديل رقم الهاتف",
+        "save": "يحفظ",
+        "save_accessibility_label": "حفظ الملف الشخصي",
+        "title": "حساب تعريفي",
+        "errors": {
+          "name_too_long": "{{fieldName}} طويل جدًا (الحد الأقصى هو 255 حرفًا)",
+          "name_cannot_contain_url": "لا يمكن أن يحتوي {{fieldName}} على عنوان URL",
+          "name_cannot_contain_html_tags": "لا يمكن أن يحتوي {{fieldName}} على وسوم HTML",
+          "email_cant_be_blank": "لا يمكن أن يكون البريد الإلكتروني فارغًا",
+          "invalid_email_format": "أدخل بريدًا إلكترونيًا صحيحًا"
+        }
+      },
+      "verify_new_email_modal": {
+        "title": "تأكيد البريد الإلكتروني",
+        "description": "أدخل الرمز المرسل إلى {{email}}",
+        "one_time_password_label": "رمز مكون من 6 أرقام",
+        "email_resend_button": "أعد إرسال الرمز",
+        "email_resend_button_accessibility_label": "أعد إرسال رمز التحقق",
+        "verify_button": "يؤكد",
+        "verify_button_accessibility_label": "تحقق من كلمة المرور لمرة واحدة",
+        "cancel_button": "يلغي",
+        "cancel_button_accessibility_label": "إلغاء تعديل البريد الإلكتروني",
+        "email_resend_button_success_toast_message": "تم إرسال رمز التحقق",
+        "email_resend_button_error_banner_message": "تعذر إرسال رمز التحقق"
+      },
+      "email_update_success_modal": {
+        "title": "تأكيد البريد الإلكتروني",
+        "description": "تم تحديث البريد الإلكتروني بنجاح. جارٍ إعادة التوجيه إلى صفحة تسجيل الدخول."
+      },
+      "profile_update_confirmation_message": "تم تحديث الملف الشخصي",
+      "email_update_confirmation_message": "تم تحديث البريد الإلكتروني إلى {{email}}",
+      "title": "حساب تعريفي",
+      "people": {
+        "pagination": {
+          "load_more": "تحميل المزيد",
+          "load_more_accessibility_label": "حمل المزيد من الناس",
+          "loading_accessibility_label": "تحميل الركاب"
+        }
+      },
+      "add_button": "يضيف"
+    },
+    "addresses": {
+      "add_button": "إضافة عنوان",
+      "add_button_text": "يضيف",
+      "add_button_accessibility_label": "إضافة عنوان",
+      "back_button": "خلف",
+      "back_button_accessibility_label": "العودة إلى تحرير العنوان {{address}}",
+      "add_address_banner": "أضف العناوين لاستخدامها عند إتمام عملية الشراء",
+      "no_addresses_banner": "لم تتم إضافة أي عناوين",
+      "address_deleted_notification": "تم حذف العنوان",
+      "cancel_adding_address_accessibility_label": "إلغاء إضافة العنوان",
+      "cancel_deletion_button": "يلغي",
+      "cancel_deletion_button_accessibility_label": "إلغاء حذف {{address}}",
+      "default_address": {
+        "title": "العنوان الافتراضي",
+        "title_accessibility_label": "العنوان الافتراضي: {{address}}"
+      },
+      "delete_button": "يمسح",
+      "delete_button_accessibility_label": "حذف {{address}}",
+      "delete_confirmation_button": "حذف العنوان",
+      "delete_confirmation_button_accessibility_label": "حذف {{address}}",
+      "delete_confirmation_message": "هل تريد حذف العنوان؟ لن تتأثر الطلبات الحالية.",
+      "delete_confirmation_title": "هل تريد حذف العنوان؟",
+      "delete_confirmation_description": "الطلبات الحالية لا تتأثر.",
+      "edit_button": "يحرر",
+      "edit_button_accessibility_label": "تعديل {{address}}",
+      "edit_section_accessibility_label": "تعديل {{address}}",
+      "edit_modal_title": {
+        "default": "تعديل العنوان",
+        "billing": "تعديل عنوان الفواتير",
+        "shipping": "تعديل عنوان الشحن"
+      },
+      "loading_accessibility_message": "عنوان التحميل",
+      "loading_addresses_accessibility_message": "جارٍ تحميل العناوين",
+      "loading_billing_accessibility_message": "جارٍ تحميل عنوان الفوترة",
+      "loading_finished_accessibility_message": "تم تحميل صفحة جديدة من العناوين",
+      "loading_shipping_accessibility_message": "جارٍ تحميل عنوان الشحن",
+      "pagination": {
+        "load_more": "تحميل المزيد",
+        "load_more_accessibility_label": "تحميل المزيد من العناوين"
+      },
+      "save_new_address_accessibility_label": "حفظ العنوان",
+      "title": "العناوين",
+      "billing_address_dropdown_placeholder": "عنوان الفواتير"
+    },
+    "address_form": {
+      "attention": "انتباه",
+      "attention_company": "الشركة/الاهتمام",
+      "attention_help_text": "اسم شخص أو قسم",
+      "auto_complete_close_accessibility_label": "إغلاق الاقتراحات",
+      "auto_complete_title": "اقتراحات",
+      "billing_address": "استخدم كعنوان للفواتير",
+      "cancel": "يلغي",
+      "cancel_accessibility_label": "إلغاء تعديل العنوان {{address}}",
+      "creation_success_notification": "تمت إضافة العنوان",
+      "default_address": "هذا هو عنواني الافتراضي",
+      "default_address_creation_success_notification": "تمت إضافة العنوان الافتراضي",
+      "default_address_update_success_notification": "تم تحديث العنوان الافتراضي",
+      "update_success_notification": "تم تحديث العنوان",
+      "save": "يحفظ",
+      "section_title_accessibility_label": "إضافة عنوان",
+      "loading_form_accessibility_message": "تحميل نموذج العنوان"
+    },
+    "account_menu": {
+      "signed_out_state": {
+        "shop_login_button": "سجّل الدخول باستخدام المتجر",
+        "continue_with_google": "تابع مع جوجل",
+        "continue_with_facebook": "تابع عبر فيسبوك",
+        "email_field_label": "بريد إلكتروني",
+        "orders_button": "طلبات",
+        "alternate_divider": "أو",
+        "section_divider": "طرق أخرى لتسجيل الدخول"
+      },
+      "aria_labels": {
+        "close_menu": "إغلاق القائمة",
+        "back_to_main_menu": "العودة إلى القائمة الرئيسية من {{title}}",
+        "open_submenu": "{{title}} ، يفتح القائمة الفرعية",
+        "loading_menu": "تحميل القائمة",
+        "sign_in_with_email": "سجّل الدخول باستخدام بريدك الإلكتروني"
+      },
+      "signed_in_state": {
+        "orders_button": "طلبات"
+      },
+      "location_picker": {
+        "search_field_placeholder": "يبحث",
+        "sheet_title": "المواقع"
+      }
+    },
+    "B2B": {
+      "draft_order_details": {
+        "payment_status": {
+          "pending": {
+            "banner_due_today_for_multiple_fulfillments": "الدفع مستحق اليوم مقابل {{count}} عملية تنفيذ",
+            "banner_overdue_for_multiple_fulfillments": "المبلغ المستحق مقابل {{count}} عملية تنفيذ",
+            "title": "الدفعة المستحقة",
+            "title_with_date": "تاريخ استحقاق الدفع {{date}}",
+            "description_overdue": "دفعتك متأخرة.",
+            "description_authorized": "سيتم خصم المبلغ من طريقة الدفع الخاصة بك في تاريخ الاستحقاق، أو يمكنك الدفع الآن."
+          },
+          "total_balance": "الرصيد الإجمالي",
+          "paid": {
+            "title_with_date": "تم الدفع في {{date}}",
+            "title": "مدفوع"
+          },
+          "refund": {
+            "title": "تم استرداد المبلغ",
+            "description_full_refund": "لقد تلقيت استرداداً كاملاً لهذا الطلب."
+          },
+          "draft": {
+            "submitted": {
+              "deposit": {
+                "due_on_date": "يستحق سداد الرصيد المتبقي في {{dueDate}} ."
+              }
+            }
+          },
+          "pay_now_accessibility_label": "ادفع الآن ثمن الطلب {{orderName}}",
+          "canceled": {
+            "description": "لم يتم توجيه أي تهمة إليك."
+          }
+        },
+        "loading": "تفاصيل طلب التحميل"
+      },
+      "locations": {
+        "contact_email": "بريد إلكتروني",
+        "tax_exemptions_modal_close": "يغلق",
+        "contact_list_title": "الناس",
+        "tax_id": "رقم التعريف الضريبي",
+        "payment_details_title": "تفاصيل الدفع",
+        "location_picker_label": "اسم الموقع",
+        "payment_terms": "شروط الدفع",
+        "contact_name": "اسم",
+        "own_role_contact_name": "أنت",
+        "multiple_tax_exemptions_and": "و",
+        "taxes_none": "لا أحد",
+        "tax_exemption_not_applicable": "غير متوفر",
+        "pagination": {
+          "load_more": "تحميل المزيد"
+        },
+        "section_title": "موقع",
+        "multiple_tax_exemptions": "{{taxExemptionsCount}} المزيد",
+        "location_picker_accessibility_label": "اسم الموقع: {{locationName}}",
+        "contact_permissions": "الأذونات",
+        "permissions_title": "الأذونات",
+        "tax_details_title": "تفاصيل الضرائب",
+        "deposit_percentage": "إيداع {{percentage}}",
+        "staff_and_permissions_title": "الموظفون والتصاريح"
+      },
+      "location_selection": {
+        "selection_cancel_button": "يلغي",
+        "selection_confirmation_button": "اختر الموقع",
+        "selection_continue_button": "يكمل",
+        "description_switch_later": "يمكنك التبديل لاحقًا",
+        "list_loading_finished_accessibility_message": "تم تحميل قائمة المواقع",
+        "title": "لأي موقع تشتري؟",
+        "list_item_without_address_accessibility_label": "{{name}} : لا يوجد عنوان",
+        "no_location_title": "الطلبات الشخصية فقط"
+      },
+      "orders": {
+        "order_list_column_headers_status": "حالة",
+        "draft_order_list": {
+          "hide_all": "إخفاء الكل",
+          "show_all": "عرض الكل",
+          "pending_orders_count_more_than_pagination_length": "{{count}} +",
+          "pending_tab_accessibility_label": {
+            "pending_orders": {
+              "one": "لديك {{count}} طلب معلق",
+              "other": "لديك {{count}} طلب معلق"
+            }
+          }
+        },
+        "order_list_column_headers_location": "موقع",
+        "removed_company_contact_tooltip": "تم فصله من الشركة"
+      },
+      "purchase_order_number": {
+        "cancel": "يلغي",
+        "add_accessibility_label": "أضف رقم أمر الشراء",
+        "add_modal_title": "أضف رقم أمر الشراء",
+        "save": "يحفظ",
+        "modal_po_number_input_label": "رقم أمر الشراء",
+        "close_modal_accessibility_label": "إغلاق نافذة رقم أمر الشراء"
+      },
+      "addresses": {
+        "billing_address_card_title": "عنوان الفواتير",
+        "add_shipping_address_button": "أضف عنوان الشحن",
+        "add_shipping_address_section_accessibility_label": "أضف عنوان الشحن",
+        "save_new_billing_address_accessibility_label": "حفظ عنوان الفواتير",
+        "save_new_shipping_address_accessibility_label": "حفظ عنوان الشحن"
+      },
+      "payment_methods": {
+        "payment_details": {
+          "draft_label": "طلب مسودة {{name}}"
+        }
+      }
+    },
+    "errors": {
+      "already_upgraded": "تم بالفعل ترقية حسابات العملاء.",
+      "failed_to_upgrade": "فشل تحديث إعدادات حساب العميل.",
+      "not_upgraded": "لا يتم ترقية حسابات العملاء.",
+      "failed_to_revert": "فشل في استعادة إعدادات حساب العميل.",
+      "revert_window_expired": "انتهت فترة التراجع.",
+      "load_orders_error": {
+        "retry_button": "إعادة المحاولة",
+        "title": "تعذر تحميل الطلبات"
+      },
+      "retry_action_label": "إعادة المحاولة",
+      "load_extension_error": {
+        "title": "خطأ"
+      },
+      "order_not_found": {
+        "title": "لم يتم العثور على الطلب"
+      },
+      "load_address_form_error": {
+        "title": "تعذر تحميل نموذج العنوان",
+        "description": "تعذر تحميل نموذج العنوان."
+      },
+      "address_deletion_error": {
+        "description": "حدثت مشكلة أثناء حذف هذا العنوان. حاول مرة أخرى أو قم بتحديث الصفحة."
+      }
+    },
+    "payment_methods": {
+      "add_payment_method": {
+        "missing_customer_error": "حدث خطأ ما. يرجى المحاولة مرة أخرى أو الاتصال بالدعم.",
+        "billing_address": {
+          "title": "عنوان الفواتير",
+          "missing_billing_address_error_message": "يرجى تحديد عنوان الفوترة"
+        },
+        "subscription_contracts": {
+          "product_details": "تفاصيل المنتج",
+          "load_more": "تحميل المزيد",
+          "more_items": {
+            "one": "{{count}} منتج إضافي"
+          },
+          "title": "استخدم طريقة الدفع هذه للطلبات المتكررة"
+        },
+        "button_title": "يضيف",
+        "payment_method_added_confirmation": "تمت إضافة طريقة الدفع",
+        "invalid_wallet_type_error": "نوع المحفظة غير صالح."
+      },
+      "store_credit": {
+        "details_modal": {
+          "event_label": "حدث",
+          "amount_label": "كمية",
+          "expiration_date_label": "تاريخ انتهاء الصلاحية",
+          "events": {
+            "payment_failure": "فشل الدفع",
+            "order_payment": "دفع الطلب",
+            "order_refund": "استرداد قيمة الطلب",
+            "adjustment": "تعديل"
+          },
+          "date_label": "تاريخ",
+          "expirable_amounts_button": "منظر",
+          "pagination": {
+            "load_more_label": "تحميل المزيد",
+            "load_more_accessibility_label": "قم بتحميل المزيد من الكميات القابلة للانتهاء"
+          },
+          "title": "رصيد متجر قابل للانتهاء",
+          "expirable_amount_label": "إجمالي المبلغ القابل للانتهاء",
+          "expired_amounts_button": "عرض المبالغ المنتهية الصلاحية"
+        },
+        "expirable_amounts_button": "عرض المبالغ القابلة للانتهاء"
+      },
+      "payment_details": {
+        "close_payment_modal": "يغلق",
+        "billing_title": "عنوان الفواتير",
+        "edit_payment_method_button": "يحرر",
+        "close_payment_modal_accessibility_label": "إغلاق نافذة تفاصيل طريقة الدفع",
+        "default_checkbox_accessibility_label": "عيّن طريقة الدفع هذه كطريقة افتراضية.",
+        "title": "تفاصيل طريقة الدفع",
+        "preauthorized_payments": "المدفوعات المعتمدة مسبقاً",
+        "invalid_payment_method": "طريقة دفع غير صالحة",
+        "replace_payment_method": "استبدال طريقة الدفع",
+        "next_payment_due": "موعد استحقاق الدفعة التالية هو {{dueDateInMonthDayYear}}"
+      },
+      "delete_payment_method_button": "يمسح",
+      "edit_payment_method": {
+        "cancel_edit_payment_method_button": "يلغي",
+        "billing_address": "عنوان الفواتير",
+        "save_payment_method_button": "يحفظ",
+        "payment_method_updated_toast": "تم تحديث طريقة الدفع"
+      },
+      "update_payment_method": {
+        "button_title": "تحديث",
+        "billing_address": "عنوان الفواتير",
+        "subscriptions_title": "الاشتراكات",
+        "pre_orders_title": "قريباً",
+        "resources_card_show_more": "عرض المزيد",
+        "resources_card_show_less": "عرض أقل",
+        "pre_orders_list_accessibility_label": "قائمة المنتجات قيد الطلب",
+        "error_message": "تعذر تحديث طريقة الدفع",
+        "loading_form_accessibility_message": "جارٍ تحميل نموذج تحديث طريقة الدفع",
+        "title": "تحديث طريقة الدفع",
+        "resources_card_scroll": "تصفح للمزيد من العناصر",
+        "resources_list_accessibility_label": "المنتجات التي يتم الاشتراك فيها والمنتجات التي لا تزال قيد الطلب والتي تستخدم طريقة الدفع هذه",
+        "loading_resources": "جارٍ تحميل الاشتراكات والطلبات القادمة"
+      },
+      "title": "طرق الدفع",
+      "card_fields": {
+        "name_on_card_label": "الاسم على البطاقة",
+        "name_on_card_placeholder": "الاسم على البطاقة",
+        "card_verification_value_label": "رمز الأمان",
+        "card_verification_value_placeholder": "رمز الأمان",
+        "card_number_label": "رقم البطاقة",
+        "card_number_placeholder": "رقم البطاقة",
+        "card_start_label": "تاريخ الإصدار (شهر / سنة)",
+        "card_start_placeholder": "تاريخ الإصدار (شهر / سنة)",
+        "tooltip": {
+          "card_security_notice": "جميع المعاملات آمنة ومشفرة."
+        }
+      },
+      "back_button": "خلف",
+      "generic_card": "بطاقة",
+      "or": "أو",
+      "delete_payment_method_button_accessibility_label": "حذف {{paymentMethodName}}",
+      "back_button_accessibility_label": "العودة إلى {{paymentMethodStepTitle}}",
+      "payment_delete": {
+        "loading_available_payment_methods_accessibility_label": "جارٍ تحميل طرق الدفع المتاحة",
+        "title": "حذف طريقة الدفع",
+        "payment_method_selector_no_alternative_payment": "لا توجد طريقة بديلة",
+        "delete_and_replace_button_accessibility_label": "احذف {{currentPaymentMethodName}} واستبدله بـ {{newPaymentMethodName}} ."
+      },
+      "credit_card_title": "بطاقة إئتمان",
+      "update_success": {
+        "title": "تم تحديث طريقة الدفع"
+      },
+      "expired": "هذه البطاقة منتهية الصلاحية",
+      "credit_or_debit_card_title": "بطاقة ائتمان أو بطاقة خصم",
+      "add_success": {
+        "title": "تمت إضافة طريقة الدفع"
+      },
+      "expiration_warning_button_accessibility_label": "عرض تحذير انتهاء الصلاحية لـ {{paymentMethodName}} التي تنتهي بـ {{lastDigits}}",
+      "google_pay": {
+        "errors": {
+          "generic": "حدثت مشكلة في خدمة Google Pay. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
+          "missing_billing_address": "يتطلب Google Pay عنوانًا للفواتير. يرجى إضافة عنوان إلى حسابك."
+        }
+      },
+      "pay_pal": {
+        "errors": {
+          "generic": "حدثت مشكلة في باي بال. حاول مرة أخرى أو استخدم طريقة دفع مختلفة."
+        }
+      },
+      "apple_pay": {
+        "errors": {
+          "generic": "حدثت مشكلة في خدمة Apple Pay. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
+          "not_available": "خدمة Apple Pay غير متوفرة على هذا الجهاز."
+        }
+      },
+      "three_d_secure": {
+        "verification_failed": "لم يتم التحقق من عملية الدفع. حاول مرة أخرى أو استخدم طريقة دفع مختلفة."
+      }
+    },
+    "intents": {
+      "subscription_replace_payment_method": {
+        "expiry_date": "تاريخ انتهاء الصلاحية: {{expiryDate}}",
+        "edit_current_payment_method": "تعديل طريقة الدفع الحالية",
+        "edit_selected_payment_method": "تعديل طريقة الدفع المختارة",
+        "save_button": "يحفظ",
+        "close_button": "يغلق",
+        "replace_with": "استبدل بـ",
+        "invalid_subscription_contract": "تعذر العثور على الاشتراك",
+        "card_number": "رقم البطاقة",
+        "title": "استبدال طريقة الدفع",
+        "success": "تم تحديث طريقة الدفع",
+        "loading": "نموذج استبدال طريقة الدفع"
+      }
+    },
+    "payment_method_brands": {
+      "laser": "الليزر",
+      "bogus": "مزيف",
+      "paypal": "باي بال",
+      "visaelectron": "فيزا إلكترون",
+      "storecredit": "رصيد المتجر",
+      "visa": "فيزا",
+      "elo": "إيلو",
+      "discover": "يكتشف",
+      "hipercard": "بطاقة هيبركارد",
+      "unionpay": "يونيون باي",
+      "shoppay": "تسوق وادفع",
+      "applepay": "أبل باي",
+      "mastercard": "ماستر كارد",
+      "googlepay": "جوجل باي",
+      "dinersclub": "داينرز كلوب"
+    },
+    "ui_components": {
+      "clear": "واضح",
+      "closeNotification": "يغلق",
+      "closeModal": "يغلق",
+      "march": "يمشي",
+      "april": "أبريل",
+      "month": {
+        "one": "شهر",
+        "other": "شهور"
+      },
+      "clipboardCopied": "تم النسخ",
+      "submit": "يُقدِّم",
+      "august": "أغسطس",
+      "monday": "الاثنين",
+      "friday": "جمعة",
+      "sunday": "الأحد",
+      "expandSheet": "يوسع",
+      "may": "يمكن",
+      "june": "يونيو",
+      "july": "يوليو",
+      "mondayAbbreviation": "شهر",
+      "tuesdayAbbreviation": "تو",
+      "wednesdayAbbreviation": "نحن",
+      "thursdayAbbreviation": "ذ",
+      "fridayAbbreviation": "الأب",
+      "saturdayAbbreviation": "سا",
+      "sundayAbbreviation": "سو",
+      "expandNotification": "عرض المزيد",
+      "february": "فبراير",
+      "september": "سبتمبر",
+      "november": "نوفمبر",
+      "december": "ديسمبر",
+      "wednesday": "الأربعاء",
+      "thursday": "يوم الخميس",
+      "saturday": "السبت",
+      "inRange": "ضمن النطاق",
+      "rangeEnd": "نهاية المدى",
+      "addFile": "إضافة ملف",
+      "minimumReached": "تم الوصول إلى الحد الأدنى لـ {{value}}",
+      "maximumReached": "تم الوصول إلى الحد الأقصى لـ {{value}}",
+      "mapClusterTitle": {
+        "one": "مجموعة من {{number}} علامة"
+      },
+      "removeTag": "إزالة العلامة",
+      "processing": "يعالج…",
+      "rangeStart": "بداية المدى",
+      "showPreviousMonth": "عرض الشهر السابق، {{month}} {{year}}"
+    },
+    "sign_in": {
+      "step_one": {
+        "input_field_label": "بريد إلكتروني",
+        "or": "أو",
+        "button": "يكمل",
+        "subheading_with_sign_in_options": "سجّل الدخول أو أنشئ حسابًا",
+        "page_title": "تسجيل الدخول - %{shop_name}"
+      },
+      "step_two": {
+        "button": "يُقدِّم",
+        "input_field_label": "رمز مكون من 6 أرقام",
+        "heading": "أدخل الرمز"
+      },
+      "error": {
+        "invalid": {
+          "invalid_email": "أدخل عنوان بريد إلكتروني صالح"
+        }
+      },
+      "processing": "يعالج…"
+    },
+    "active_inspector": {
+      "extension": {
+        "remove_tooltip": "يزيل",
+        "move_down_tooltip": "انتقل إلى الموضع التالي",
+        "move_up": "انقل الامتداد إلى الموضع السابق"
+      }
+    },
+    "subscriptions": {
+      "update_payment_instrument": {
+        "cancel": "يلغي",
+        "save": "يحفظ",
+        "no_payment_methods_available": "لا تتوفر طرق دفع",
+        "select_new_payment_method": "اختر طريقة دفع جديدة",
+        "title": "استبدال طريقة الدفع",
+        "success": "تم تحديث طريقة الدفع"
+      }
+    },
+    "profile_preview_bar": {
+      "viewing": "أنت تشاهد:",
+      "close_preview": "إغلاق المعاينة",
+      "hide_bar": "إخفاء الشريط",
+      "customize_button": "تخصيص"
+    },
+    "shop_ads": {
+      "button": "استكشف المزيد في المتجر",
+      "next_button": "التالي",
+      "previous_button": "سابق",
+      "title": "منتجات أخرى قد تعجبك",
+      "subtitle": "متوفر لفترة محدودة"
+    },
+    "settings": {
+      "title": "إعدادات",
+      "loading_accessibility_message": "جارٍ تحميل صفحة الإعدادات",
+      "log_out_everywhere": {
+        "warning_message": "سيتم تسجيل خروجك أيضًا من هذا الجهاز."
+      }
+    },
+    "throttle": {
+      "too_many_attempts": {
+        "description": "يرجى المحاولة مرة أخرى بعد بضع دقائق"
+      }
+    }
+  },
+  "actions": {
+    "show_all_options": "عرض جميع الخيارات",
+    "see_items": {
+      "one": "انظر العنصر {{ count }}",
+      "other": "انظر {{ count }} عنصرًا"
+    },
+    "show_filters": "فلتر",
+    "show_less": "عرض أقل",
+    "show_more": "عرض المزيد",
+    "sign_in_options": "خيارات تسجيل دخول أخرى",
+    "view_in_your_space": "عرض في مساحتك",
+    "view_all": "عرض الكل",
+    "more": "أكثر",
+    "zoom": "تكبير",
+    "close_dialog": "إغلاق الحوار",
+    "reset": "إعادة ضبط",
+    "enter_using_password": "أدخل باستخدام كلمة المرور",
+    "sign_up": "اشتراك",
+    "submit": "يُقدِّم",
+    "view_store_information": "عرض معلومات المتجر",
+    "sort": "نوع",
+    "added": "تمت الإضافة",
+    "apply": "يتقدم",
+    "back": "خلف",
+    "clear": "واضح",
+    "close": "يغلق",
+    "open": "يفتح",
+    "choose": "يختار",
+    "remove": "يزيل",
+    "add": "يضيف",
+    "clear_all": "مسح الكل",
+    "add_to_cart": "أضف إلى السلة"
+  },
+  "blocks": {
+    "contact_form": {
+      "name": "اسم",
+      "email": "بريد إلكتروني",
+      "phone": "هاتف",
+      "comment": "تعليق",
+      "post_success": "نشكركم على تواصلكم معنا. سنعاود الاتصال بكم في أقرب وقت ممكن.",
+      "error_heading": "يرجى تعديل ما يلي:"
+    },
+    "email_signup": {
+      "label": "بريد إلكتروني",
+      "placeholder": "عنوان البريد الإلكتروني",
+      "success": "شكراً لاشتراكك!"
+    },
+    "filter": "فلتر",
+    "load_video": "تحميل الفيديو: {{ description }}",
+    "sold_out": "نفذ",
+    "payment_methods": "طرق الدفع",
+    "slider_label": "شريط التمرير"
+  },
+  "blogs": {
+    "article": {
+      "comments_heading": {
+        "one": "{{ count }} تعليق",
+        "other": "{{ count }} تعليقات"
+      }
+    },
+    "comment_form": {
+      "email": "بريد إلكتروني",
+      "error": "لم يتم نشر التعليق، يرجى معالجة ما يلي:",
+      "heading": "اترك تعليقًا",
+      "message": "رسالة",
+      "moderated": "يرجى ملاحظة أن التعليقات تحتاج إلى الموافقة قبل نشرها.",
+      "name": "اسم",
+      "post": "أضف تعليقًا",
+      "success_moderated": "تم نشر التعليق، وهو بانتظار الموافقة.",
+      "success": "تم نشر التعليق"
+    }
+  },
+  "content": {
+    "cancel": "يلغي",
+    "discount": "تخفيض",
+    "account_title": "حساب",
+    "terms_and_policies": "الشروط والسياسات",
+    "account_title_personalized": "مرحباً {{ first_name }}",
+    "account_orders": "طلبات",
+    "account_profile": "حساب تعريفي",
+    "cart_estimated_total": "الإجمالي المُقدّر",
+    "cart_title": "عربة التسوق",
+    "cart_subtotal": "المجموع الفرعي",
+    "cart_total": "إجمالي سلة التسوق",
+    "checkout": "الدفع",
+    "collection_placeholder": "عنوان المجموعة",
+    "discount_code": "رمز الخصم",
+    "shipping_discount_error": "تظهر خصومات الشحن عند إتمام عملية الشراء بعد إضافة العنوان",
+    "discount_code_error": "لا يمكن تطبيق رمز الخصم على سلة التسوق الخاصة بك",
+    "discounts": "خصومات",
+    "duties_and_taxes_included": "الرسوم والضرائب مشمولة.",
+    "duties_and_taxes_included_shipping_at_checkout_with_policy_html": "الرسوم والضرائب مشمولة. يتم احتساب الخصومات وتكاليف <a href=\"&lt;span%20class='notranslate'&gt;{{%20link%20}}&lt;/span&gt;\">الشحن</a> عند إتمام عملية الشراء.",
+    "duties_and_taxes_included_shipping_at_checkout_with_policy_without_discounts_html": "الرسوم والضرائب مشمولة. يتم حساب تكلفة الشحن عند إتمام عملية الشراء.",
+    "duties_and_taxes_included_shipping_at_checkout_without_policy": "الرسوم والضرائب مشمولة. يتم احتساب الخصومات وتكاليف الشحن عند إتمام عملية الشراء.",
+    "duties_and_taxes_included_shipping_at_checkout_without_policy_without_discounts": "الرسوم والضرائب مشمولة. يتم حساب تكلفة الشحن عند إتمام عملية الشراء.",
+    "duties_included": "الواجبات المشمولة.",
+    "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "الرسوم الجمركية مشمولة. يتم احتساب الضرائب والخصومات وتكاليف <a href=\"&lt;span%20class='notranslate'&gt;{{%20link%20}}&lt;/span&gt;\">الشحن</a> عند إتمام عملية الشراء.",
+    "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_without_discounts_html": "الرسوم الجمركية مشمولة. يتم حساب تكلفة الشحن عند إتمام عملية الشراء.",
+    "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "الرسوم الجمركية مشمولة. يتم احتساب الضرائب والخصومات وتكاليف الشحن عند إتمام عملية الشراء.",
+    "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy_without_discounts": "الرسوم الجمركية مشمولة. يتم حساب تكلفة الشحن عند إتمام عملية الشراء.",
+    "featured_products": "المنتجات المميزة",
+    "filters": "الفلاتر",
+    "grid_view": {
+      "default_view": "تقصير",
+      "grid_fieldset": "شبكة الأعمدة",
+      "single_item": "أعزب",
+      "zoom_out": "تصغير العرض"
+    },
+    "inventory_low_stock": "مخزون منخفض",
+    "inventory_in_stock": "في الأوراق المالية",
+    "inventory_out_of_stock": "إنتهى من المخزن",
+    "item_count": {
+      "one": "{{ count }} عنصر",
+      "other": "{{ count }} عنصرًا"
+    },
+    "item_count_cutoff": "أكثر من {{ count }} عنصرًا",
+    "language": "لغة",
+    "localization_region_and_language": "المنطقة واللغة",
+    "no_products_found": "لم يتم العثور على أي منتجات.",
+    "no_results_found": "لم يتم العثور على نتائج",
+    "page_placeholder_title": "عنوان الصفحة",
+    "page_placeholder_content": "اختر صفحة لعرض محتواها.",
+    "pagination": {
+      "nav_label": "التنقل بين الصفحات",
+      "previous": "سابق",
+      "next": "التالي",
+      "page": "الصفحة {{ page }}"
+    },
+    "pickup_available_at_html": "الاستلام متاح في <b>{{ location }}</b>",
+    "pickup_available_in": "خدمة الاستلام متاحة، {{ pickup_time }}",
+    "pickup_not_available": "خدمة الاستلام غير متاحة حاليًا",
+    "powered_by": "سيتم تشغيل هذا المتجر بواسطة",
+    "price": "سعر",
+    "price_compare_at": "قارن بالسعر",
+    "product_badge_sale": "خصم",
+    "search_results_resource_pages": "الصفحات",
+    "search_input_label": "يبحث",
+    "search_input_placeholder": "يبحث",
+    "search": "يبحث",
+    "errors": "أخطاء",
+    "recently_viewed_products": "تم الاطلاع عليه مؤخراً",
+    "taxes_included": "الضرائب مشمولة.",
+    "price_regular": "السعر العادي",
+    "product_image": "صورة المنتج",
+    "product_total": "إجمالي المنتج",
+    "product_card_placeholder": "عنوان المنتج",
+    "read_more": "اقرأ المزيد...",
+    "variant_total": "إجمالي المتغيرات",
+    "product_count": "عدد المنتجات",
+    "price_at": "في",
+    "product_badge_sold_out": "نفذ",
+    "quantity": "كمية",
+    "search_results_resource_products": "منتجات",
+    "search_results_view_all": "عرض الكل",
+    "search_results_view_all_button": "عرض الكل",
+    "recipient_form_email_label_my_email": "بريدي الإلكتروني",
+    "price_sale": "سعر البيع",
+    "remove_all": "إزالة الكل",
+    "search_results_resource_articles": "منشورات المدونة",
+    "view_cart": "عرض سلة التسوق",
+    "your_cart": "سلة التسوق الخاصة بك",
+    "price_filter_html": "أعلى سعر هو {{ price }}",
+    "items_added_to_cart": {
+      "other": "تمت إضافة {{ count }} عنصرًا إلى سلة التسوق",
+      "one": "تمت إضافة عنصر واحد إلى سلة التسوق"
+    },
+    "shipping_policy": "يتم احتساب تكلفة الشحن عند إتمام عملية الشراء.",
+    "search_results_resource_collections": "المجموعات",
+    "total_items": "إجمالي العناصر",
+    "unavailable": "غير متاح",
+    "price_range": "نطاق الأسعار",
+    "search_results_resource_products_count": {
+      "other": "{{ count }} منتجًا"
+    },
+    "seller_note": "تعليمات خاصة",
+    "taxes_at_checkout_shipping_at_checkout_with_policy_html": "يتم احتساب الضرائب والخصومات وتكاليف <a href=\"&lt;span%20class='notranslate'&gt;{{%20link%20}}&lt;/span&gt;\">الشحن</a> عند إتمام عملية الشراء.",
+    "taxes_at_checkout_shipping_at_checkout_without_policy_without_discounts": "يتم احتساب الضرائب وتكاليف الشحن عند إتمام عملية الشراء."
+  },
+  "accessibility": {
+    "cart": "عربة التسوق",
+    "menu": "قائمة طعام",
+    "remove": "يزيل",
+    "skip_to_text": "انتقل إلى المحتوى",
+    "slideshow_pause": "إيقاف عرض الشرائح مؤقتًا",
+    "close_dialog": "إغلاق الحوار",
+    "open_hotspot": "نقطة اتصال مفتوحة",
+    "play_model": "نموذج ثلاثي الأبعاد للعب",
+    "reset_search": "إعادة ضبط البحث",
+    "find_country": "ابحث عن البلد",
+    "quantity": "كمية",
+    "filter_count": {
+      "other": "تم تطبيق {{ count }} من عوامل التصفية"
+    },
+    "localization_region_and_language": "مُحدد المنطقة واللغة",
+    "skip_to_product_info": "انتقل إلى معلومات المنتج",
+    "play_video": "تشغيل الفيديو",
+    "slideshow": "عرض الشرائح",
+    "slideshow_next": "الشريحة التالية",
+    "unit_price": "سعر الوحدة",
+    "discount_applied": "رمز الخصم المُطبق: {{ code }}",
+    "loading_product_recommendations": "جارٍ تحميل توصيات المنتجات",
+    "search_results_no_results": "لم يتم العثور على نتائج لـ \" {{ query }} \"",
+    "slide_status": "الشريحة {{ index }} من {{ length }}",
+    "pause_video": "إيقاف الفيديو مؤقتًا",
+    "new_window": "يفتح في نافذة جديدة.",
+    "discount": "استخدم رمز الخصم",
+    "scroll_to": "انتقل إلى {{ title }}",
+    "skip_to_results_list": "انتقل إلى قائمة النتائج"
+  },
+  "placeholders": {
+    "blog_post_title": "عنوان",
+    "blog_post_date": "تاريخ",
+    "search": "يبحث",
+    "blog_post_author": "مؤلف",
+    "product_title": "عنوان المنتج",
+    "password": "كلمة المرور",
+    "blog_posts": "منشورات المدونة"
+  },
+  "products": {
+    "product": {
+      "added_to_cart": "تمت إضافته إلى سلة التسوق",
+      "default_title": "العنوان الافتراضي",
+      "sold_out": "نفذ",
+      "quantity": "كمية",
+      "adding_to_cart": "إضافة...",
+      "add_to_cart": "أضف إلى السلة",
+      "unavailable": "غير متاح",
+      "add_to_cart_error": "حدث خطأ أثناء إضافة المنتج إلى سلة التسوق",
+      "sticky_add_to_cart": "شريط الإضافة السريعة إلى السلة",
+      "quantity_error_max": "يبلغ الحد الأقصى لهذا العنصر {{ maximum }}"
+    }
+  },
+  "fields": {
+    "separator": "ل"
+  },
+  "gift_cards": {
+    "issued": {
+      "qr_image_alt": "رمز الاستجابة السريعة — امسحه ضوئيًا لاسترداد بطاقة الهدية"
+    }
+  }
+}
