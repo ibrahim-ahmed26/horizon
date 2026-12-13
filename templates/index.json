@@ -266,7 +266,7 @@
       },
       "name": "Featured collection",
       "settings": {
-        "collection": "sunglasses",
+        "collection": "archive-sunglasses",
         "layout_type": "grid",
         "carousel_on_mobile": false,
         "max_products": 8,
@@ -486,7 +486,7 @@
                   "name": "t:names.button",
                   "settings": {
                     "label": "Shop now",
-                    "link": "shopify://collections/sunglasses",
+                    "link": "shopify://collections/archive-sunglasses",
                     "open_in_new_tab": false,
                     "style_class": "button",
                     "width": "fit-content",
